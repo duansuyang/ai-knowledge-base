@@ -558,6 +558,36 @@
         "Memory",
         "MCP"
       ]
+    },
+    {
+      "name": "Negotiation-Based Attacks on Language Model Agents",
+      "url": "https://arxiv.org/abs/2612.29325",
+      "reported_at": "2026-12-18T18:11:00",
+      "tags": [
+        "Agent",
+        "AISafety",
+        "MultiAgent"
+      ]
+    },
+    {
+      "name": "GeoPres: Post-Hoc Dimensionality Reduction of Text Embeddings",
+      "url": "https://arxiv.org/abs/2612.29450",
+      "reported_at": "2026-12-18T18:11:00",
+      "tags": [
+        "RAG",
+        "Embedding",
+        "VectorDB"
+      ]
+    },
+    {
+      "name": "Decepticon: Autonomous Red Team Agent",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "reported_at": "2026-12-18T18:11:00",
+      "tags": [
+        "Agent",
+        "MCP",
+        "AISafety"
+      ]
     }
   ]
 }

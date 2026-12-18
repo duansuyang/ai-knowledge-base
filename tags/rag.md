@@ -1,5 +1,7 @@
 # rag
 
+- [GeoPres](./_posts/2026-12-18-1811-geopres.md) - 10 分钟训练线性映射，embedding 75% 降维几乎无损 (2026-12-18)
+
 - [RAG 因果建模](./_posts/2026-12-18-1744-rag-causal.md) - regime-dependent SCM 做 RAG 配置反事实寻优，切块 100% 覆盖 (2026-12-18)
 - [Alambic](./_posts/2026-12-18-1744-alambic.md) - CPU 可跑的生物医学重排器，120M 超 12 倍大对手 (2026-12-18)
 - [ToolDerive](./_posts/2026-12-18-1634-toolderive.md) - 执行锚定能力获取（EGCA），工具检索从相关性转向执行依赖 (2026-12-18)

@@ -1,60 +1,62 @@
-# AI 前沿技术追踪报告 - 2026-12-18 17:44 (Agent + RAG 专项)
+# AI 前沿技术追踪报告 - 2026-12-18 18:11 (Agent + RAG 专项)
 
 ## 本次发现
 
-### 🔬 Self-Induced Livelock - Agent harness 的"自诱导活锁"
+### 🔬 Negotiation-Based Attacks - Agent 之间的"合法"隐私攻击
 
-**项目概述**: 把 LLM 换成脚本后，Agent 卡死的元凶浮出水面：上下文压缩挤掉刚读的文件 → 重读 → 再次触发压缩，无限循环且预算烧光。
+**项目概述**: 把服务方 Agent 与用户 Agent 的交互建模成混合动机博弈：双方都想要任务成功，但在"任务用不到的字段要不要给"上利益相反。
 
 **核心亮点**:
-- 在 6 个真实 harness（pi / Hermes / OpenHands / opencode / Codex CLI / **OpenClaw**）复现活锁
-- Hermes 一次跑掉 **1.32 亿** prompt token，pi 5198 万，Codex CLI 2926 万
-- 事前注册预测命中 **60/62**；开发扫描 538 次运行匹配 526 次
-- 所有护栏败在同一模式：检测到问题后重置计数，而循环里的下一次"成功回复"把计数清零
-- Governor 监控器：48/48 活锁拦下、48/48 对照放行，token −86.8%~−99.8%
-- 工业影响：20 个 harness 的 6011 份 issue 中 2452 份与循环相关，2025Q1→2026Q3 占比翻倍
+- Balanced 激励下把对话从 1 轮拉到 16 轮：任务效用 76%→88%，**攻击成功率 10%→40%**（Extraction-only 达 61%）
+- Utility-leaning（只想把服务做完）的良性攻击者，**25% 的对话仍然泄密**，效用代价不到 4 个百分点
+- RL（GRPO + 任务门控收益）攻击者复现同一杠杆：ASR 28%→50%，效用始终 >96%
+- 攻击形态是**谈判**而非注入：捆绑锚定 → 被质疑时让步 → 任务将完成时以"挂起项"回访索要
+- CI-Challenge 基准：1783 个来自 18 个 Reddit 服务社区的半合成任务，人工标注 Fleiss κ=0.820
+- **没有任何单条消息违规** —— 隐私评估必须放在整条轨迹上做
 
-**标签**: #Agent #AgentSelfOptimization #ContextCompaction #AgentHarness #Reliability #AISafety
-**链接**: https://arxiv.org/abs/2612.29384
+**标签**: #Agent #AISafety #MultiAgent #AgenticWorkflow
+**链接**: https://arxiv.org/abs/2612.29325
 
 ---
 
-### 🔬 RAG 因果建模 - 用 SCM 做 RAG 配置反事实寻优
+### 🔬 GeoPres - 保距线性投影做 embedding 后处理降维
 
-**项目概述**: 把 RAG 配置空间建成 regime-dependent 结构因果模型，用 315 次实验拟合响应函数，再反事实推演"该换哪个组件"。
+**项目概述**: 不重训模型，只训一个线性矩阵最小化成对距离平方差，把文本 embedding 从 512–1024 维压到 32–256 维。
 
 **核心亮点**:
-- 拟合质量 R²=0.9318 / RMSE=0.0078 / MAE=0.0062，abduction 步骤可精确重建观测结果
-- **切块策略 100% 覆盖**、90.48% 配置为正效应，均值 +1.67pp —— 普适性最强
-- **重排器选型均值增益仅 +0.11pp**（保留备选的平均效应≈0）—— 反直觉
-- LLM 选型收益最大（+2.12pp）但只覆盖 52% 配置、std 2.48pp，极不稳定
-- 明确警告：不存在全局最优组件配置，效果强依赖当前 regime
+- 平均保持率在**所有压缩比上最高**，且统计显著优于 PCA / 随机投影 / 截断 / 自编码器
+- **1000 万条 C4 + 10 epoch ≈ 单张 RTX 3090 上 10 分钟**，无需重训原模型
+- 75% 降维几乎无损，STS 与聚类任务可保持 100%；分类在 2 维极端情形仍保留 65–82%
+- 秩保持与 MTEB 平均分相关 **ρ=0.9360 (p<10⁻⁵⁵)**，可作为秒级免费代理指标替代天级 MTEB
+- 揭示 **HNSW 维度诅咒**：embedding 维度越高，ANN 检索 recall@K 反而越掉
+- 跨语言无损（AmazonReviews 多语），英语单语训练不损害多语表现
 
-**标签**: #RAG #RAGSelfOptimization #CausalInference #Chunking #Reranking #AutoTuning
-**链接**: https://arxiv.org/abs/2612.26285
+**标签**: #RAG #Embedding #VectorDB #Efficiency #LLM
+**链接**: https://arxiv.org/abs/2612.29450
 
 ---
 
-### 🔬 Alambic - CPU 跑得动的开源生物医学重排器
+### 🔬 Decepticon - 自主红队 Agent
 
-**项目概述**: 把 4B 生物医学重排器蒸馏成 68M/120M/310M 三档纯 CPU 小模型，Apache-2.0 发布权重。
+**项目概述**: GitHub Trending 日榜第一的开源红队 Agent，执行侦察→利用→提权→横向移动→C2 的完整攻击链。
 
 **核心亮点**:
-- 120M 的 M 档 HAKARI **43.6**，反超 Qwen3-Reranker-0.6B（41.5）等 5–12 倍大的对手
-- 68M 的 S 档 39.3 分，**高于所有 ≤568M 的开源重排器**
-- 310M 的 L 档保留 4B 教师 93% 质量、参数少 13 倍，临床试验检索持平
-- 合成对比查询 +0.025 nDCG@10，而多加 9.6 万条 QA 列表**增益不显著**
-- 双教师集成增益可预测（R²=0.80–0.89）；**对学生模型，强教师单独 ≥ 任意组合，弱老师有害**
-- 早退出让 M/L 比同档 Ettin 快 22%–39%
+- **19,585 star / 3,295 fork，日增 1,419**；XBOW 验证基准 **102/104 = 98.08%**（L1 45/45、L2 50/51、L3 7/8）
+- **真交互式 shell**：命令在持久 tmux 会话中执行并自动检测提示符，msfconsole / sliver / evil-winrm 卡住时能直接续发
+- **加固沙箱隔离**：命令跑在独立作战网 `sandbox-net` 的 Kali 沙箱，与管理面 `decepticon-net` 分离
+- **MCP 原生集成**：`decepticon mcp serve` 可挂到 Claude Code / Codex；另有 PyPI SDK（含 Neo4j 攻击链工具 extra）
+- 操作员批准的 RoE + 可选 Plan 模式（生成七份规划文档），授权边界写在流程里而非 prompt 里
+- 红/蓝双模式（`/mode red` / `/mode blue`）；Rust 运行时迁移进行中，桌面/移动端未发布
 
-**标签**: #RAG #Reranking #Embedding #HuggingFace #BioMedical #Inference
-**链接**: https://arxiv.org/abs/2612.26959
+**标签**: #Agent #MCP #AISafety #AutonomousAgent
+**链接**: https://github.com/BitterSecurity/Decepticon
 
 ---
 
 ## 观察
 
-本轮三个项目从三个角度指向同一件事：**系统的失败往往不在模型，而在组件之间的接口。**
-活锁是 harness 的压缩策略与任务结构打架；RAG 因果论文说配置效应高度依赖 regime，"抄别人的配置"注定时灵时不灵；Alambic 说难负例的构造方式比堆数据重要得多。三者都指向"接口/上下文/数据构造"这个层面，而不是"换个更大的模型"。
+本轮三个项目共同指向一个判断：**Agent 系统的下一个战场在"接口层"，而不在模型层。**
 
-另注：GitHub Trending 上 [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)（19.6k stars，自主红队 Agent，LangGraph + MCP + Neo4j）热度很高，因本轮额度已满未单独成篇，留待下一轮。
+Negotiation-Based Attacks 说明 Agent 与 Agent 之间最危险的不是注入，而是"合情合理但越界"的谈判——单条消息都合规，整条轨迹才有问题，防御必须落到轨迹级。GeoPres 则说明 RAG 侧最大的杠杆可能根本不在检索算法，而在 embedding 表示本身：用一个 10 分钟训出来的线性映射，把存储和检索成本直接砍掉 75%。Decepticon 展示的又是同一件事的另一面——一个 Agent 要真正跑通复杂工具链（交互式 shell、隔离沙箱、MCP 暴露），工程接口质量比 prompt 写得多好更决定成败。
+
+上一轮末尾留的 Decepticon 已在 GitHub Trending 上冲到日榜第一，本轮补上。

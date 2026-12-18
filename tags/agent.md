@@ -6,6 +6,9 @@ description: Agent/IAG 相关项目索引
 # Agent 相关项目
 
 ## 最新更新
+- [Negotiation-Based Attacks](./_posts/2026-12-18-1811-negotiation-attacks.md) - Agent 间混合动机博弈，多轮对话让越权取数 ASR 翻近 4 倍 (2026-12-18)
+- [Decepticon](./_posts/2026-12-18-1811-decepticon.md) - 自主红队 Agent，真实攻击链 + MCP 化，XBOW 98.08% (2026-12-18)
+
 - [Self-Induced Livelock](./_posts/2026-12-18-1744-livelock.md) - Agent harness 自诱导活锁，6 个 harness 复现，预测命中 60/62 (2026-12-18)
 - [ToolDerive](./_posts/2026-12-18-1634-toolderive.md) - 执行依赖驱动的主动工具发现，PlanBench-XL 70.7% (2026-12-18)
 - [NavRSI](./_posts/2026-12-18-1634-navrsi.md) - 帕累托前沿导航的多目标 Agent 自我改进，HV 中位 +23% (2026-12-18)

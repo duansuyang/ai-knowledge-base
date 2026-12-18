@@ -1,37 +1,37 @@
-🔬 **AI 前沿追踪 (Agent + RAG) - 2026-12-18 16:34**
+🔬 **AI 前沿追踪 (Agent + RAG) - 2026-12-18 18:11**
 
 ---
 
-### 🔬 NavRSI
+### 🔬 Negotiation-Based Attacks
 
-多目标 Agent 自我改进：用演化的帕累托前沿选方向，用 NavSkill 经验库指导具体修改，同时改进效用/安全/Token/工具调用。
+服务方 Agent 与用户 Agent 的混合动机博弈：双方都想完成任务，却在"任务用不到的字段"上利益相反。多轮对话让越权取数攻击成功率翻近 4 倍。
 
-🏷️ 标签: #Agent #AgentSelfOptimization #RSI #MultiObjective #Safety
-📊 亮点: 23/30 设置 HV 最优，中位 +23% | 定位两瓶颈：修改成功率仅 59%、安全目标仅 17% | 跨基准迁移 10/10 胜出
-🔗 https://arxiv.org/abs/2612.25663
-
----
-
-### 🔬 ToolDerive
-
-把工具检索从语义匹配升级为执行依赖驱动：卡住时从目标反推缺失输入，检索能提供该输入的"生产者"工具。
-
-🏷️ 标签: #Agent #RAG #ToolRetrieval #MCP #AgenticRAG
-📊 亮点: 命名「前置暴露-选择鸿沟」——给 LLM 看执行依赖，选中概率仅 19.9% | PlanBench-XL 70.7% vs BRIA 17.3% | 干净归因 8.3%→56.7%
-🔗 https://arxiv.org/abs/2612.22756
+🏷️ 标签: #Agent #AISafety #MultiAgent #AgenticWorkflow
+📊 亮点: H=1→16 任务效用 76%→88%、ASR 10%→40% | 良性攻击者 25% 对话泄密、效用代价 <4pp | 攻击形态是"谈判"不是注入，单条消息都合法
+🔗 https://arxiv.org/abs/2612.29325
 
 ---
 
-### 🔬 Mirabase
+### 🔬 GeoPres
 
-开源 Agent 上下文系统：版本化文件 + 知识库 + 长期记忆 + Context Compiler，多个 Agent 通过 MCP 共享同一份带引用的上下文。
+不重训模型，只训一个线性矩阵最小化成对距离平方差，把文本 embedding 从 512–1024 维压到 32–256 维。
 
-🏷️ 标签: #Agent #RAG #Memory #MCP #ContextEngineering #SelfHosted
-📊 亮点: 输入 token 31,299→5,510（−82.4%）准确率保持 96.3% | LoCoMo 记忆 82.21% 超 MemOS/Mem0 | SDK+框架集成+Helm 工程完备
-🔗 https://github.com/mirabase/mirabase
+🏷️ 标签: #RAG #Embedding #VectorDB #Efficiency
+📊 亮点: 所有压缩比上平均保持率最高，显著优于 PCA/随机投影 | 1000 万条 C4 + 单卡 3090 十分钟训完 | 秩保持与 MTEB 相关 ρ=0.936，可当秒级代理指标 | 揭示 HNSW 维度诅咒
+🔗 https://arxiv.org/abs/2612.29450
 
 ---
 
-💡 **本轮观察**: 三个项目指向同一趋势——Agent 的瓶颈正从"模型能力"转向"控制结构"。都主张把关键决策从 LLM 的自由裁量权中拿出来，交给可度量的外部机制。
+### 🔬 Decepticon
+
+GitHub Trending 日榜第一的开源自主红队 Agent，执行侦察→利用→提权→横向移动→C2 完整攻击链。
+
+🏷️ 标签: #Agent #MCP #AISafety #AutonomousAgent
+📊 亮点: 19.6k star，日增 1,419 | XBOW 基准 102/104 = 98.08% | 持久 tmux 会话跑真交互式工具 | 作战网与管理面隔离的 Kali 沙箱 | 可作 MCP Server 挂 Claude Code/Codex
+🔗 https://github.com/BitterSecurity/Decepticon
+
+---
+
+💡 **本轮观察**: 三个项目都指向"接口层"而非"模型层"——Agent 间的越权只有轨迹级才看得见，RAG 的最大杠杆可能只在 embedding 表示上，红队 Agent 的成败也由工程接口而非 prompt 决定。
 
 ✅ 已同步至 GitHub 知识库

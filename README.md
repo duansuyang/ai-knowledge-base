@@ -15,6 +15,10 @@
 - [Memory](./tags/memory.md)
 
 ## 最近更新
+- 2026-12-18: [Negotiation-Based Attacks](./_posts/2026-12-18-1811-negotiation-attacks.md) - Agent 间混合动机博弈，多轮对话 ASR 10%→40%
+- 2026-12-18: [GeoPres](./_posts/2026-12-18-1811-geopres.md) - 保距线性投影做 embedding 后处理降维，75% 压缩几乎无损
+- 2026-12-18: [Decepticon](./_posts/2026-12-18-1811-decepticon.md) - 自主红队 Agent，真实攻击链 + MCP，XBOW 98.08%
+
 
 - 2026-12-18: [Self-Induced Livelock](./_posts/2026-12-18-1744-livelock.md) - Agent harness 自诱导活锁，6 个 harness 复现 + 事前预测
 - 2026-12-18: [RAG 因果建模](./_posts/2026-12-18-1744-rag-causal.md) - 用 regime-dependent SCM 做 RAG 配置反事实寻优

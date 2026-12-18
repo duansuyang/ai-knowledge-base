@@ -6,6 +6,8 @@ description: Model Context Protocol 相关项目索引
 # MCP 相关项目
 
 ## 最新更新
+- [Decepticon](./_posts/2026-12-18-1811-decepticon.md) - 可挂载到 Claude Code/Codex 的红队 MCP Server + PyPI SDK (2026-12-18)
+
 - [Mirabase](./_posts/2026-12-18-1634-mirabase.md) - 官方 MCP server 的 Agent 上下文引擎 (2026-12-18)
 
 - [Microsoft MCP](./_posts/2026-03-06-1941-microsoft-mcp.md) - 微软官方MCP服务器实现目录 (2026-03-06)

@@ -1,5 +1,7 @@
 # llm
 
+- [GeoPres](./../_posts/2026-12-18-1811-geopres.md) - 保距线性投影做 embedding 后处理降维，显著优于 PCA/随机投影 (2026-12-18)
+
 - [Alambic](./../_posts/2026-12-18-1744-alambic.md) - 蒸馏 + 早退出的开源生物医学重排模型三档 (2026-12-18)
 - [dLLM](./../_posts/2026-03-04-2125-dllm.md) - 扩散语言模型训练框架，统一扩散模型训练和评估
 - [Recursive Models for Long-Horizon Reasoning](./../_posts/2026-03-04-0342-recursive-models.md) - 突破上下文限制的递归推理模型，让LLM通过递归调用自身解决长程推理任务
