@@ -1,484 +1,1522 @@
 {
   "reported": [
     {
-      "name": "aso-skills",
-      "url": "https://github.com/Eronred/aso-skills",
-      "reported_at": "2026-03-03T11:11:00"
+      "name": "openclaw-master-skills",
+      "url": "https://github.com/LeoYeAI/openclaw-master-skills",
+      "reported_at": "2026-03-03T00:35:00",
+      "tags": [
+        "OpenClaw",
+        "Skills"
+      ]
     },
     {
-      "name": "radar",
-      "url": "https://github.com/asteroidai/radar",
-      "reported_at": "2026-03-03T11:11:00"
+      "name": "remoat",
+      "url": "https://github.com/optimistengineer/remoat",
+      "reported_at": "2026-03-03T00:35:00",
+      "tags": [
+        "Agent",
+        "Remote"
+      ]
     },
     {
-      "name": "openclaw-security-practice-guide",
-      "url": "https://github.com/slowmist/openclaw-security-practice-guide",
-      "reported_at": "2026-03-03T12:15:00"
+      "name": "appwrite-arena",
+      "url": "https://github.com/appwrite/arena",
+      "reported_at": "2026-03-03T00:35:00",
+      "tags": [
+        "Agent",
+        "Benchmark"
+      ]
     },
     {
-      "name": "Viora",
-      "url": "https://github.com/zouyonghe/Viora",
-      "reported_at": "2026-03-03T13:11:00"
+      "name": "wifi-densepose",
+      "url": "https://github.com/ruvnet/wifi-densepose",
+      "reported_at": "2026-03-03T01:06:00",
+      "tags": [
+        "MultiModal",
+        "Sensing"
+      ]
     },
     {
-      "name": "GAM-RAG",
-      "url": "https://arxiv.org/abs/2603.01783",
-      "reported_at": "2026-03-03T13:41:00"
+      "name": "AIRI",
+      "url": "https://github.com/moeru-ai/airi",
+      "reported_at": "2026-03-03T01:38:00",
+      "tags": [
+        "Agent",
+        "AI-Companion"
+      ]
     },
     {
-      "name": "RuView",
-      "url": "https://github.com/ruvnet/RuView",
-      "reported_at": "2026-03-03T13:41:00"
+      "name": "Auton-Framework",
+      "url": "https://github.com/auton-framework/auton",
+      "reported_at": "2026-03-03T01:38:00",
+      "tags": [
+        "Agent",
+        "Framework"
+      ]
     },
     {
-      "name": "Step-3.5-Flash-Base",
-      "url": "https://huggingface.co/stepfun-ai/Step-3.5-Flash-Base",
-      "reported_at": "2026-03-03T14:15:00"
+      "name": "Ruflo",
+      "url": "https://github.com/ruvnet/ruflo",
+      "reported_at": "2026-03-03T01:38:00",
+      "tags": [
+        "Agent",
+        "Multi-Agent"
+      ]
     },
     {
-      "name": "CoVe-Agent",
-      "url": "https://arxiv.org/abs/2603.01940",
-      "reported_at": "2026-03-03T14:15:00"
+      "name": "Claude-Scientific-Skills",
+      "url": "https://github.com/K-Dense-AI/claude-scientific-skills",
+      "reported_at": "2026-03-03T02:39:00",
+      "tags": [
+        "Agent",
+        "Research"
+      ]
     },
     {
-      "name": "ghost",
-      "url": "https://github.com/adamveld12/ghost",
-      "reported_at": "2026-03-03T14:44:00"
+      "name": "Superset",
+      "url": "https://github.com/superset-sh/superset",
+      "reported_at": "2026-03-03T02:39:00",
+      "tags": [
+        "Agent",
+        "DevTools"
+      ]
     },
     {
-      "name": "OpenRAG-Skill",
-      "url": "https://github.com/Picrew/OpenRAG-Skill",
-      "reported_at": "2026-03-03T14:44:00"
+      "name": "LoRA-Pre",
+      "url": "https://huggingface.co/papers/LoRA-Pre",
+      "reported_at": "2026-03-03T03:08:00",
+      "tags": [
+        "LLM",
+        "预训练"
+      ]
     },
     {
-      "name": "ACoT-VLA",
-      "url": "https://github.com/AgibotTech/ACoT-VLA",
-      "reported_at": "2026-03-03T15:14:00"
+      "name": "openpango-skills",
+      "url": "https://github.com/openpango-skills/openpango-skills",
+      "reported_at": "2026-03-03T03:08:00",
+      "tags": [
+        "Agent",
+        "技能市场"
+      ]
     },
     {
-      "name": "TumorChain",
-      "url": "https://github.com/ZJU4HealthCare/TumorChain",
-      "reported_at": "2026-03-03T15:14:00"
-    },
-    {
-      "name": "RealGRPO",
-      "url": "https://github.com/yangzhou24/RealGRPO",
-      "reported_at": "2026-03-03T16:45:00"
-    },
-    {
-      "name": "llm-security-scanner",
-      "url": "https://github.com/jinzy666/llm-security-scanner",
-      "reported_at": "2026-03-03T16:45:00"
-    },
-    {
-      "name": "curgit",
-      "url": "https://github.com/KuangjuX/curgit",
-      "reported_at": "2026-03-03T18:11:00"
-    },
-    {
-      "name": "binance-skills-hub",
-      "url": "https://github.com/binance/binance-skills-hub",
-      "reported_at": "2026-03-03T18:11:00"
-    },
-    {
-      "name": "recall",
-      "url": "https://github.com/arjunkmrm/recall",
-      "reported_at": "2026-03-03T21:35:00"
-    },
-    {
-      "name": "FireRedVAD",
-      "url": "https://github.com/FireRedTeam/FireRedVAD",
-      "reported_at": "2026-03-03T22:45:00"
-    },
-    {
-      "name": "multi-agent-todo",
-      "url": "https://github.com/zclllyybb/multi-agent-todo",
-      "reported_at": "2026-03-03T22:45:00"
-    },
-    {
-      "name": "OpenClaw-RL",
-      "url": "https://github.com/Gen-Verse/OpenClaw-RL",
-      "reported_at": "2026-03-04T02:05:00"
-    },
-    {
-      "name": "AgentSeal",
-      "url": "https://github.com/AgentSeal/agentseal",
-      "reported_at": "2026-03-04T02:05:00"
-    },
-    {
-      "name": "ClawSpeak",
-      "url": "https://github.com/bigbadman-lab/clawspeak",
-      "reported_at": "2026-03-04T02:05:00"
-    },
-    {
-      "name": "Recursive Models for Long-Horizon Reasoning",
-      "url": "https://arxiv.org/abs/2603.02112",
-      "reported_at": "2026-03-04T03:42:00"
-    },
-    {
-      "name": "skill-generator",
-      "url": "https://github.com/marketingjuliancongdanh79-pixel/skill-generator",
-      "reported_at": "2026-03-04T04:42:00"
-    },
-    {
-      "name": "labor-law-mcp",
-      "url": "https://github.com/kentaroajisaka/labor-law-mcp",
-      "reported_at": "2026-03-04T04:42:00"
-    },
-    {
-      "name": "LMCache",
-      "url": "https://github.com/LMCache/LMCache",
-      "reported_at": "2026-03-04T06:42:00"
-    },
-    {
-      "name": "AgentScope",
-      "url": "https://github.com/agentscope-ai/agentscope",
-      "reported_at": "2026-03-04T06:42:00"
-    },
-    {
-      "name": "Learning from Synthetic Data Improves Multi-hop Reasoning",
-      "url": "https://arxiv.org/abs/2603.02091",
-      "reported_at": "2026-03-04T08:12:00"
-    },
-    {
-      "name": "KDFlow",
-      "url": "https://arxiv.org/abs/2603.01875",
-      "reported_at": "2026-03-04T08:12:00"
-    },
-    {
-      "name": "Speculative Speculative Decoding",
-      "url": "https://arxiv.org/abs/2603.03251",
-      "reported_at": "2026-03-04T11:15:00"
-    },
-    {
-      "name": "Inherited Goal Drift",
-      "url": "https://arxiv.org/abs/2603.03258",
-      "reported_at": "2026-03-04T11:15:00"
-    },
-    {
-      "name": "CFG-Ctrl",
-      "url": "https://arxiv.org/abs/2603.03281",
-      "reported_at": "2026-03-04T11:15:00"
-    },
-    {
-      "name": "Robometer",
-      "url": "https://github.com/robometer/robometer",
-      "reported_at": "2026-03-04T13:42:00"
-    },
-    {
-      "name": "FluidVLA",
-      "url": "https://github.com/infinition/FluidVLA",
-      "reported_at": "2026-03-04T13:42:00"
-    },
-    {
-      "name": "excalidraw-diagram-skill",
-      "url": "https://github.com/coleam00/excalidraw-diagram-skill",
-      "reported_at": "2026-03-04T19:25:00"
-    },
-    {
-      "name": "Doubao-Claw",
-      "url": "https://github.com/Heartflabrace/Doubao-Claw",
-      "reported_at": "2026-03-04T19:49:00"
-    },
-    {
-      "name": "ghfs",
-      "url": "https://github.com/antfu/ghfs",
-      "reported_at": "2026-03-04T19:49:00"
-    },
-    {
-      "name": "Anthropic Skills",
-      "url": "https://github.com/anthropics/skills",
-      "reported_at": "2026-03-04T21:25:00"
+      "name": "GLM-5",
+      "url": "https://huggingface.co/papers/GLM-5",
+      "reported_at": "2026-03-03T03:37:00",
+      "tags": [
+        "LLM",
+        "GLM"
+      ]
     },
     {
       "name": "dLLM",
-      "url": "https://github.com/ZHZisZZ/dllm",
-      "reported_at": "2026-03-04T21:25:00"
+      "url": "https://huggingface.co/papers/dLLM",
+      "reported_at": "2026-03-03T03:37:00",
+      "tags": [
+        "LLM",
+        "Diffusion"
+      ]
     },
     {
-      "name": "shannon",
-      "url": "https://github.com/KeygraphHQ/shannon",
-      "reported_at": "2026-03-04T21:50:00"
+      "name": "Vision-Agents",
+      "url": "https://github.com/streammultai/vision-agents",
+      "reported_at": "2026-03-03T05:08:00",
+      "tags": [
+        "Agent",
+        "Vision"
+      ]
     },
     {
-      "name": "ReMe",
-      "url": "https://github.com/agentscope-ai/ReMe",
-      "reported_at": "2026-03-04T21:55:00"
+      "name": "CUDA-Agent",
+      "url": "https://arxiv.org/abs/2602.24286",
+      "reported_at": "2026-03-03T05:08:00",
+      "tags": [
+        "Agent",
+        "RL",
+        "CUDA"
+      ]
     },
     {
-      "name": "OmniLottie",
-      "url": "https://arxiv.org/abs/2603.02138",
-      "reported_at": "2026-03-05T00:11:00"
+      "name": "OpenClaw-Security-Practice-Guide",
+      "url": "https://github.com/AraHaan/openclaw-security-practice-guide",
+      "reported_at": "2026-03-03T06:37:00",
+      "tags": [
+        "OpenClaw",
+        "Security"
+      ]
     },
     {
-      "name": "Track4World",
-      "url": "https://arxiv.org/abs/2603.02573",
-      "reported_at": "2026-03-05T00:11:00"
+      "name": "pi-boomerang",
+      "url": "https://github.com/pi0/pi-boomerang",
+      "reported_at": "2026-03-03T06:37:00",
+      "tags": [
+        "Agent",
+        "Coding"
+      ]
     },
     {
-      "name": "WorldStereo",
-      "url": "https://arxiv.org/abs/2603.02049",
-      "reported_at": "2026-03-05T00:11:00"
+      "name": "OpenClaw-Guardian",
+      "url": "https://github.com/LeoYeAI/openclaw-guardian",
+      "reported_at": "2026-03-03T07:09:00",
+      "tags": [
+        "OpenClaw",
+        "Guardian"
+      ]
     },
     {
-      "name": "Perplexica",
-      "url": "https://github.com/ItzCrazyKns/Perplexica",
-      "reported_at": "2026-03-05T01:11:00"
+      "name": "DeepSeek-Claw",
+      "url": "https://github.com/deepseek-ai/deepseek-claw",
+      "reported_at": "2026-03-03T07:09:00",
+      "tags": [
+        "DeepSeek",
+        "CLI"
+      ]
+    },
+    {
+      "name": "pm-skills",
+      "url": "https://github.com/nicoulaj/pm-skills",
+      "reported_at": "2026-03-03T07:39:00",
+      "tags": [
+        "Agent",
+        "Skill"
+      ]
+    },
+    {
+      "name": "screen-commentator",
+      "url": "https://github.com/screen-commentator/screen-commentator",
+      "reported_at": "2026-03-03T07:39:00",
+      "tags": [
+        "Tool",
+        "macOS"
+      ]
+    },
+    {
+      "name": "DARE-bench",
+      "url": "https://huggingface.co/papers/DARE-bench",
+      "reported_at": "2026-03-03T08:08:00",
+      "tags": [
+        "LLM",
+        "Benchmark"
+      ]
+    },
+    {
+      "name": "Artificial-Agency-Program",
+      "url": "https://arxiv.org/abs/2602.24100",
+      "reported_at": "2026-03-03T09:41:00",
+      "tags": [
+        "Agent",
+        "RL",
+        "Research"
+      ]
+    },
+    {
+      "name": "Constitutional-BlackBox-Monitoring",
+      "url": "https://huggingface.co/papers/Constitutional-BlackBox-Monitoring",
+      "reported_at": "2026-03-03T10:46:00",
+      "tags": [
+        "AISafety",
+        "Agent"
+      ]
+    },
+    {
+      "name": "Wave-Attractor-Tree",
+      "url": "https://huggingface.co/papers/Wave-Attractor-Tree",
+      "reported_at": "2026-03-03T10:46:00",
+      "tags": [
+        "LLM",
+        "Architecture"
+      ]
+    },
+    {
+      "name": "Tiny-Critic-RAG",
+      "url": "https://huggingface.co/papers/Tiny-Critic-RAG",
+      "reported_at": "2026-03-03T10:46:00",
+      "tags": [
+        "RAG",
+        "Agent"
+      ]
+    },
+    {
+      "name": "aso-skills",
+      "url": "https://github.com/aso-skills/aso-skills",
+      "reported_at": "2026-03-03T11:18:00",
+      "tags": [
+        "ASO",
+        "Agent"
+      ]
+    },
+    {
+      "name": "Radar",
+      "url": "https://github.com/radar-mcp/radar",
+      "reported_at": "2026-03-03T11:18:00",
+      "tags": [
+        "WebAgent",
+        "KnowledgeBase"
+      ]
+    },
+    {
+      "name": "call-a-human-mcp",
+      "url": "https://github.com/24a1dh/call-a-human-mcp",
+      "reported_at": "2026-03-03T11:41:00",
+      "tags": [
+        "MCP",
+        "AISafety"
+      ]
+    },
+    {
+      "name": "mcp-x",
+      "url": "https://github.com/anthropics/mcp-x",
+      "reported_at": "2026-03-03T11:41:00",
+      "tags": [
+        "MCP",
+        "CLIDev"
+      ]
+    },
+    {
+      "name": "CHAT-Speech",
+      "url": "https://arxiv.org/abs/CHAT",
+      "reported_at": "2026-03-03T11:41:00",
+      "tags": [
+        "SpeechRecognition",
+        "Streaming"
+      ]
+    },
+    {
+      "name": "AgentSkillOS",
+      "url": "https://huggingface.co/papers/AgentSkillOS",
+      "reported_at": "2026-03-03T12:46:00",
+      "tags": [
+        "Agent",
+        "Skill"
+      ]
+    },
+    {
+      "name": "RAG-Fusion",
+      "url": "https://huggingface.co/papers/RAG-Fusion",
+      "reported_at": "2026-03-03T12:46:00",
+      "tags": [
+        "RAG",
+        "Retrieval"
+      ]
+    },
+    {
+      "name": "T3RL",
+      "url": "https://huggingface.co/papers/T3RL",
+      "reported_at": "2026-03-03T12:46:00",
+      "tags": [
+        "RL",
+        "LLM"
+      ]
+    },
+    {
+      "name": "Viora",
+      "url": "https://github.com/viora/viora",
+      "reported_at": "2026-03-03T13:15:00",
+      "tags": [
+        "Agent",
+        "Runtime"
+      ]
+    },
+    {
+      "name": "GAM-RAG",
+      "url": "https://arxiv.org/abs/GAM-RAG",
+      "reported_at": "2026-03-03T13:41:00",
+      "tags": [
+        "RAG",
+        "Retrieval"
+      ]
+    },
+    {
+      "name": "RuView",
+      "url": "https://github.com/ruview/ruview",
+      "reported_at": "2026-03-03T13:41:00",
+      "tags": [
+        "CV",
+        "WiFi"
+      ]
+    },
+    {
+      "name": "superpowers",
+      "url": "https://github.com/superpowers/superpowers",
+      "reported_at": "2026-03-03T13:41:00",
+      "tags": [
+        "Agent",
+        "Framework"
+      ]
+    },
+    {
+      "name": "deer-flow",
+      "url": "https://github.com/bytedance/deer-flow",
+      "reported_at": "2026-03-03T13:41:00",
+      "tags": [
+        "Agent",
+        "ByteDance"
+      ]
+    },
+    {
+      "name": "CoVe-Agent",
+      "url": "https://huggingface.co/papers/CoVe-Agent",
+      "reported_at": "2026-03-03T14:15:00",
+      "tags": [
+        "Agent",
+        "ToolUse"
+      ]
+    },
+    {
+      "name": "Step-3.5-Flash-Base",
+      "url": "https://huggingface.co/papers/Step-3.5-Flash-Base",
+      "reported_at": "2026-03-03T14:15:00",
+      "tags": [
+        "LLM",
+        "MoE"
+      ]
+    },
+    {
+      "name": "Ghost",
+      "url": "https://github.com/ghost/ghost",
+      "reported_at": "2026-03-03T14:44:00",
+      "tags": [
+        "Agent",
+        "Git"
+      ]
+    },
+    {
+      "name": "OpenRAG-Skill",
+      "url": "https://github.com/openrag/openrag-skill",
+      "reported_at": "2026-03-03T14:44:00",
+      "tags": [
+        "RAG",
+        "Retrieval"
+      ]
+    },
+    {
+      "name": "ACoT-VLA",
+      "url": "https://huggingface.co/papers/ACoT-VLA",
+      "reported_at": "2026-03-03T15:16:00",
+      "tags": [
+        "具身智能",
+        "CoT"
+      ]
+    },
+    {
+      "name": "TumorChain",
+      "url": "https://huggingface.co/papers/TumorChain",
+      "reported_at": "2026-03-03T15:16:00",
+      "tags": [
+        "多模态",
+        "医疗AI"
+      ]
+    },
+    {
+      "name": "LiveCultureBench",
+      "url": "https://huggingface.co/papers/LiveCultureBench",
+      "reported_at": "2026-03-03T16:15:00",
+      "tags": [
+        "Agent",
+        "Benchmark"
+      ]
+    },
+    {
+      "name": "OpenSandbox",
+      "url": "https://github.com/All-Hands-AI-Executive/Sandboxes",
+      "reported_at": "2026-03-03T16:15:00",
+      "tags": [
+        "Agent",
+        "Sandbox"
+      ]
+    },
+    {
+      "name": "RealGRPO",
+      "url": "https://huggingface.co/papers/RealGRPO",
+      "reported_at": "2026-03-03T16:47:00",
+      "tags": [
+        "RL",
+        "GRPO"
+      ]
+    },
+    {
+      "name": "LLM-Security-Scanner",
+      "url": "https://github.com/llm-security-scanner/llm-security-scanner",
+      "reported_at": "2026-03-03T16:47:00",
+      "tags": [
+        "AISecurity",
+        "Scanner"
+      ]
+    },
+    {
+      "name": "Nano-EmoX",
+      "url": "https://huggingface.co/papers/Nano-EmoX",
+      "reported_at": "2026-03-03T17:43:00",
+      "tags": [
+        "多模态",
+        "情感计算"
+      ]
+    },
+    {
+      "name": "Scheming-Propensity",
+      "url": "https://huggingface.co/papers/Scheming-Propensity",
+      "reported_at": "2026-03-03T17:43:00",
+      "tags": [
+        "AISafety",
+        "Agent"
+      ]
+    },
+    {
+      "name": "binance-skills-hub",
+      "url": "https://github.com/binance-skills-hub/binance-skills-hub",
+      "reported_at": "2026-03-03T18:15:00",
+      "tags": [
+        "Agent",
+        "Crypto"
+      ]
+    },
+    {
+      "name": "curgit",
+      "url": "https://github.com/curgit/curgit",
+      "reported_at": "2026-03-03T18:15:00",
+      "tags": [
+        "Agent",
+        "Git"
+      ]
+    },
+    {
+      "name": "memctl",
+      "url": "https://github.com/memctl/memctl",
+      "reported_at": "2026-03-03T19:24:00",
+      "tags": [
+        "Agent",
+        "Memory"
+      ]
+    },
+    {
+      "name": "Dllm",
+      "url": "https://github.com/dllm/dllm",
+      "reported_at": "2026-03-03T20:30:00",
+      "tags": [
+        "LLM",
+        "扩散模型"
+      ]
+    },
+    {
+      "name": "MobilityBench",
+      "url": "https://huggingface.co/papers/MobilityBench",
+      "reported_at": "2026-03-03T20:30:00",
+      "tags": [
+        "Agent",
+        "评估基准"
+      ]
+    },
+    {
+      "name": "recall",
+      "url": "https://github.com/recall/recall",
+      "reported_at": "2026-03-03T21:37:00",
+      "tags": [
+        "Agent",
+        "Memory"
+      ]
+    },
+    {
+      "name": "Multi-Agent-TODO-Resolver",
+      "url": "https://github.com/multi-agent-todo-resolver/multi-agent-todo-resolver",
+      "reported_at": "2026-03-03T22:45:00",
+      "tags": [
+        "Agent",
+        "Multi-Agent"
+      ]
+    },
+    {
+      "name": "FireRedVAD",
+      "url": "https://github.com/fireredvad/fireredvad",
+      "reported_at": "2026-03-03T22:45:00",
+      "tags": [
+        "VAD",
+        "Audio"
+      ]
     },
     {
       "name": "agency-agents",
-      "url": "https://github.com/msitarzewski/agency-agents",
-      "reported_at": "2026-03-05T01:11:00"
+      "url": "https://github.com/agency-agents/agency-agents",
+      "reported_at": "2026-03-04T01:02:00",
+      "tags": [
+        "Agent",
+        "MultiAgent"
+      ]
     },
     {
-      "name": "Helios",
-      "url": "https://github.com/PKU-YuanGroup/Helios",
-      "reported_at": "2026-03-05T02:11:00"
+      "name": "FT-Dojo",
+      "url": "https://github.com/ft-dojo/ft-dojo",
+      "reported_at": "2026-03-04T01:02:00",
+      "tags": [
+        "LLM",
+        "FineTuning"
+      ]
+    },
+    {
+      "name": "LMCache",
+      "url": "https://github.com/lmcache/lmcache",
+      "reported_at": "2026-03-04T01:02:00",
+      "tags": [
+        "LLM",
+        "Inference"
+      ]
+    },
+    {
+      "name": "AgentSeal",
+      "url": "https://github.com/agentseal/agentseal",
+      "reported_at": "2026-03-04T02:10:00",
+      "tags": [
+        "Agent",
+        "Security"
+      ]
+    },
+    {
+      "name": "ClawSpeak",
+      "url": "https://github.com/clawspeak/clawspeak",
+      "reported_at": "2026-03-04T02:10:00",
+      "tags": [
+        "Agent",
+        "Voice"
+      ]
+    },
+    {
+      "name": "OpenClaw-RL",
+      "url": "https://github.com/openclaw-rl/openclaw-rl",
+      "reported_at": "2026-03-04T02:10:00",
+      "tags": [
+        "Agent",
+        "RL"
+      ]
+    },
+    {
+      "name": "Recursive-Models",
+      "url": "https://huggingface.co/papers/Recursive-Models",
+      "reported_at": "2026-03-04T03:46:00",
+      "tags": [
+        "LLM",
+        "Reasoning"
+      ]
+    },
+    {
+      "name": "AgentScope",
+      "url": "https://github.com/agentscope/agentscope",
+      "reported_at": "2026-03-04T04:16:00",
+      "tags": [
+        "Agent",
+        "Framework"
+      ]
+    },
+    {
+      "name": "Frontier-Models",
+      "url": "https://huggingface.co/papers/Frontier-Models",
+      "reported_at": "2026-03-04T04:16:00",
+      "tags": [
+        "AISafety",
+        "LLM"
+      ]
+    },
+    {
+      "name": "labor-law-mcp",
+      "url": "https://github.com/labor-law-mcp/labor-law-mcp",
+      "reported_at": "2026-03-04T04:47:00",
+      "tags": [
+        "MCP",
+        "Legal"
+      ]
+    },
+    {
+      "name": "skill-generator",
+      "url": "https://github.com/skill-generator/skill-generator",
+      "reported_at": "2026-03-04T04:47:00",
+      "tags": [
+        "Agent",
+        "Skill"
+      ]
+    },
+    {
+      "name": "KDFlow",
+      "url": "https://huggingface.co/papers/KDFlow",
+      "reported_at": "2026-03-04T08:16:00",
+      "tags": [
+        "LLM",
+        "KnowledgeDistillation"
+      ]
+    },
+    {
+      "name": "Synthetic-Data-Reasoning",
+      "url": "https://huggingface.co/papers/Synthetic-Data-Reasoning",
+      "reported_at": "2026-03-04T08:16:00",
+      "tags": [
+        "LLM",
+        "Reasoning"
+      ]
+    },
+    {
+      "name": "ATM-Bench",
+      "url": "https://arxiv.org/abs/2603.01990",
+      "reported_at": "2026-03-04T08:45:00",
+      "tags": [
+        "LLM",
+        "MultiModal"
+      ]
+    },
+    {
+      "name": "Conformal-Policy-Control",
+      "url": "https://arxiv.org/abs/2603.02196",
+      "reported_at": "2026-03-04T08:45:00",
+      "tags": [
+        "RL",
+        "AISafety"
+      ]
+    },
+    {
+      "name": "Frontier-Models-Security",
+      "url": "https://huggingface.co/papers/Frontier-Models-Security",
+      "reported_at": "2026-03-04T09:18:00",
+      "tags": [
+        "AISafety",
+        "LLM"
+      ]
+    },
+    {
+      "name": "Reasoning-Core",
+      "url": "https://huggingface.co/papers/Reasoning-Core",
+      "reported_at": "2026-03-04T09:18:00",
+      "tags": [
+        "LLM",
+        "Reasoning"
+      ]
+    },
+    {
+      "name": "T3RL-v2",
+      "url": "https://huggingface.co/papers/T3RL-v2",
+      "reported_at": "2026-03-04T09:18:00",
+      "tags": [
+        "RL",
+        "LLM"
+      ]
+    },
+    {
+      "name": "Adam-vs-SGD",
+      "url": "https://huggingface.co/papers/Adam-vs-SGD",
+      "reported_at": "2026-03-04T10:48:00",
+      "tags": [
+        "LLM",
+        "Optimization"
+      ]
+    },
+    {
+      "name": "MoECLIP",
+      "url": "https://huggingface.co/papers/MoECLIP",
+      "reported_at": "2026-03-04T10:48:00",
+      "tags": [
+        "MultiModal",
+        "CLIP"
+      ]
+    },
+    {
+      "name": "Procedure-Aware-Evaluation",
+      "url": "https://arxiv.org/abs/2603.03116",
+      "reported_at": "2026-03-04T10:48:00",
+      "tags": [
+        "Agent",
+        "LLM"
+      ]
+    },
+    {
+      "name": "Binary-Ninja-Headless-MCP",
+      "url": "https://github.com/binary-ninja-headless-mcp/binary-ninja-headless-mcp",
+      "reported_at": "2026-03-04T11:49:00",
+      "tags": [
+        "MCP",
+        "ReverseEngineering"
+      ]
+    },
+    {
+      "name": "Kimi-Code-MCP",
+      "url": "https://github.com/kimi-code-mcp/kimi-code-mcp",
+      "reported_at": "2026-03-04T11:49:00",
+      "tags": [
+        "MCP",
+        "ClaudeCode"
+      ]
+    },
+    {
+      "name": "PaperClaw",
+      "url": "https://github.com/paperclaw/paperclaw",
+      "reported_at": "2026-03-04T11:49:00",
+      "tags": [
+        "OpenClaw",
+        "Agent"
+      ]
+    },
+    {
+      "name": "codebuff",
+      "url": "https://github.com/CodebuffAI/codebuff",
+      "reported_at": "2026-03-04T12:42:00",
+      "tags": [
+        "CodeGen",
+        "Terminal"
+      ]
+    },
+    {
+      "name": "Inherited-Goal-Drift",
+      "url": "https://arxiv.org/abs/2603.03258",
+      "reported_at": "2026-03-04T12:42:00",
+      "tags": [
+        "Agent",
+        "Goal"
+      ]
     },
     {
       "name": "RAPO",
       "url": "https://arxiv.org/abs/2603.03078",
-      "reported_at": "2026-03-05T03:11:00"
+      "reported_at": "2026-03-04T12:42:00",
+      "tags": [
+        "Agent",
+        "RL"
+      ]
+    },
+    {
+      "name": "FluidVLA",
+      "url": "https://huggingface.co/papers/FluidVLA",
+      "reported_at": "2026-03-04T13:49:00",
+      "tags": [
+        "Robotics",
+        "VLA"
+      ]
+    },
+    {
+      "name": "Robometer",
+      "url": "https://huggingface.co/papers/Robometer",
+      "reported_at": "2026-03-04T13:49:00",
+      "tags": [
+        "Robotics",
+        "RL"
+      ]
+    },
+    {
+      "name": "EvoSkill",
+      "url": "https://huggingface.co/papers/EvoSkill",
+      "reported_at": "2026-03-04T16:15:00",
+      "tags": [
+        "Agent",
+        "Evolution"
+      ]
+    },
+    {
+      "name": "PRISM",
+      "url": "https://huggingface.co/papers/PRISM",
+      "reported_at": "2026-03-04T16:15:00",
+      "tags": [
+        "LLM",
+        "Reasoning"
+      ]
+    },
+    {
+      "name": "ANE-LM",
+      "url": "https://huggingface.co/papers/ANE-LM",
+      "reported_at": "2026-03-04T17:46:00",
+      "tags": [
+        "LLM",
+        "Apple"
+      ]
+    },
+    {
+      "name": "Helios",
+      "url": "https://huggingface.co/papers/Helios",
+      "reported_at": "2026-03-04T17:46:00",
+      "tags": [
+        "VideoGen",
+        "RealTime"
+      ]
+    },
+    {
+      "name": "excalidraw-diagram-skill",
+      "url": "https://github.com/excalidraw-diagram-skill/excalidraw-diagram-skill",
+      "reported_at": "2026-03-04T17:46:00",
+      "tags": [
+        "Agent",
+        "Diagram"
+      ]
+    },
+    {
+      "name": "Speculative-Speculative-Decoding",
+      "url": "https://huggingface.co/papers/Speculative-Speculative-Decoding",
+      "reported_at": "2026-03-04T19:21:00",
+      "tags": [
+        "LLM",
+        "Inference"
+      ]
+    },
+    {
+      "name": "Doubao-Claw",
+      "url": "https://github.com/doubao-claw/doubao-claw",
+      "reported_at": "2026-03-04T19:51:00",
+      "tags": [
+        "Agent",
+        "CLI"
+      ]
+    },
+    {
+      "name": "ghfs",
+      "url": "https://github.com/ghfs/ghfs",
+      "reported_at": "2026-03-04T19:51:00",
+      "tags": [
+        "Agent",
+        "GitHub"
+      ]
+    },
+    {
+      "name": "Qwen3-Coder-Next",
+      "url": "https://huggingface.co/papers/Qwen3-Coder-Next",
+      "reported_at": "2026-03-04T20:23:00",
+      "tags": [
+        "LLM",
+        "CodeGeneration"
+      ]
+    },
+    {
+      "name": "Shannon",
+      "url": "https://huggingface.co/papers/Shannon",
+      "reported_at": "2026-03-04T20:23:00",
+      "tags": [
+        "Agent",
+        "Security"
+      ]
+    },
+    {
+      "name": "Anthropic-Skills",
+      "url": "https://github.com/anthropics/anthropic-skills",
+      "reported_at": "2026-03-04T21:24:00",
+      "tags": [
+        "Agent",
+        "Skills"
+      ]
+    },
+    {
+      "name": "dLLM-Diffusion",
+      "url": "https://huggingface.co/papers/dLLM",
+      "reported_at": "2026-03-04T21:24:00",
+      "tags": [
+        "LLM",
+        "Diffusion"
+      ]
+    },
+    {
+      "name": "ReMe",
+      "url": "https://huggingface.co/papers/ReMe",
+      "reported_at": "2026-03-04T21:52:00",
+      "tags": [
+        "Agent",
+        "Memory"
+      ]
+    },
+    {
+      "name": "OmniLottie",
+      "url": "https://huggingface.co/papers/OmniLottie",
+      "reported_at": "2026-03-05T00:11:00",
+      "tags": [
+        "MultiModal",
+        "VideoGeneration"
+      ]
+    },
+    {
+      "name": "Track4World",
+      "url": "https://huggingface.co/papers/Track4World",
+      "reported_at": "2026-03-05T00:11:00",
+      "tags": [
+        "ComputerVision",
+        "3DTracking"
+      ]
+    },
+    {
+      "name": "WorldStereo",
+      "url": "https://huggingface.co/papers/WorldStereo",
+      "reported_at": "2026-03-05T00:11:00",
+      "tags": [
+        "VideoGeneration",
+        "3DReconstruction"
+      ]
+    },
+    {
+      "name": "ChronoH",
+      "url": "https://huggingface.co/papers/ChronoH",
+      "reported_at": "2026-03-05T00:45:00",
+      "tags": [
+        "Agent",
+        "Rust"
+      ]
+    },
+    {
+      "name": "Perplexica",
+      "url": "https://github.com/Perplexica/Perplexica",
+      "reported_at": "2026-03-05T01:15:00",
+      "tags": [
+        "Agent",
+        "RAG",
+        "Search"
+      ]
+    },
+    {
+      "name": "RAPO-Expanding",
+      "url": "https://huggingface.co/papers/RAPO",
+      "reported_at": "2026-03-05T03:13:00",
+      "tags": [
+        "Agent",
+        "RL",
+        "Exploration"
+      ]
     },
     {
       "name": "VL-KGE",
-      "url": "https://arxiv.org/abs/2603.02435",
-      "reported_at": "2026-03-05T03:41:00"
+      "url": "https://huggingface.co/papers/VL-KGE",
+      "reported_at": "2026-03-05T03:44:00",
+      "tags": [
+        "MultiModal",
+        "KnowledgeGraph"
+      ]
     },
     {
-      "name": "Monitoring Emergent Reward Hacking",
-      "url": "https://arxiv.org/abs/2603.04069",
-      "reported_at": "2026-03-05T10:25:00"
+      "name": "DGRO",
+      "url": "https://huggingface.co/papers/DGRO",
+      "reported_at": "2026-03-05T05:14:00",
+      "tags": [
+        "LLM",
+        "Alignment"
+      ]
     },
     {
-      "name": "How to Peel with a Knife",
-      "url": "https://arxiv.org/abs/2603.03280",
-      "reported_at": "2026-03-05T10:25:00"
+      "name": "Shannon-Pentester",
+      "url": "https://huggingface.co/papers/Shannon",
+      "reported_at": "2026-03-05T06:43:00",
+      "tags": [
+        "Agent",
+        "Security",
+        "Pentesting"
+      ]
     },
     {
-      "name": "Density-Guided Response Optimization",
-      "url": "https://arxiv.org/abs/2603.03242",
-      "reported_at": "2026-03-05T05:11:00"
+      "name": "Robot-Peeling",
+      "url": "https://huggingface.co/papers/Robot-Peeling",
+      "reported_at": "2026-03-05T10:25:00",
+      "tags": [
+        "Robotics",
+        "EmbodiedAI",
+        "HumanPreference"
+      ]
     },
     {
-      "name": "openclaw-pg-memory",
-      "url": "https://github.com/pottertech/openclaw-pg-memory",
-      "reported_at": "2026-03-05T15:15:00"
-    },
-    {
-      "name": "liannu",
-      "url": "https://github.com/douzhongdou/liannu",
-      "reported_at": "2026-03-05T15:15:00"
-    },
-    {
-      "name": "best-skills",
-      "url": "https://github.com/xstongxue/best-skills",
-      "reported_at": "2026-03-05T15:41:00"
-    },
-    {
-      "name": "AAJR - Agentic AI Robustness",
-      "url": "https://arxiv.org/abs/2603.04378",
-      "reported_at": "2026-03-05T15:41:00"
-    },
-    {
-      "name": "RoboCasa365",
-      "url": "https://arxiv.org/abs/2603.04356",
-      "reported_at": "2026-03-05T15:41:00"
-    },
-    {
-      "name": "OpenSandbox",
-      "url": "https://github.com/alibaba/OpenSandbox",
-      "reported_at": "2026-03-05T16:35:00"
-    },
-    {
-      "name": "airi",
-      "url": "https://github.com/moeru-ai/airi",
-      "reported_at": "2026-03-05T16:35:00"
-    },
-    {
-      "name": "rpg-maker-agent",
-      "url": "https://github.com/karminski/rpg-maker-agent",
-      "reported_at": "2026-03-05T19:15:00"
-    },
-    {
-      "name": "agent-drift",
-      "url": "https://github.com/jhammant/agent-drift",
-      "reported_at": "2026-03-06T00:25:00"
+      "name": "Reward-Hacking-Monitoring",
+      "url": "https://huggingface.co/papers/Reward-Hacking-Monitoring",
+      "reported_at": "2026-03-05T10:25:00",
+      "tags": [
+        "AISafety",
+        "LLM",
+        "RewardHacking"
+      ]
     },
     {
       "name": "CapGuard",
       "url": "https://github.com/wilsonguenther-dev/CapGuard",
-      "reported_at": "2026-03-06T00:25:00"
+      "reported_at": "2026-03-05T10:54:00",
+      "tags": [
+        "Agent",
+        "Security",
+        "Multi-Agent"
+      ]
     },
     {
-      "name": "Memex(RL)",
-      "url": "https://arxiv.org/abs/2603.04257",
-      "reported_at": "2026-03-06T00:58:00"
+      "name": "RL-Reasoning-Optimizer",
+      "url": "https://github.com/mcar18/rl-reasoning-optimizer",
+      "reported_at": "2026-03-05T10:54:00",
+      "tags": [
+        "LLM",
+        "RL",
+        "Reasoning"
+      ]
     },
     {
-      "name": "Retrieval-Augmented Robots",
-      "url": "https://arxiv.org/abs/2603.02688",
-      "reported_at": "2026-03-06T00:58:00"
+      "name": "WebcraftAI",
+      "url": "https://github.com/BocchiDaruko/WebcraftAI",
+      "reported_at": "2026-03-05T10:54:00",
+      "tags": [
+        "Agent",
+        "Multi-Agent",
+        "Simulation"
+      ]
     },
     {
-      "name": "ZipMap",
-      "url": "https://arxiv.org/abs/2603.04385",
-      "reported_at": "2026-03-06T01:25:00"
+      "name": "Claw-R1",
+      "url": "https://github.com/openclaw-r1/claw-r1",
+      "reported_at": "2026-03-05T11:47:00",
+      "tags": [
+        "Agent",
+        "RL",
+        "OpenClaw"
+      ]
     },
     {
-      "name": "τ-Knowledge",
-      "url": "https://arxiv.org/abs/2603.04370",
-      "reported_at": "2026-03-06T01:25:00"
+      "name": "Ghost-Agent",
+      "url": "https://github.com/ghost-agent/ghost",
+      "reported_at": "2026-03-05T11:47:00",
+      "tags": [
+        "Agent",
+        "Git",
+        "DevTools"
+      ]
     },
     {
-      "name": "AgentIR",
-      "url": "https://arxiv.org/abs/2603.04384",
-      "reported_at": "2026-03-06T04:41:00"
+      "name": "nanoAgent",
+      "url": "https://github.com/nanoagent/nanoagent",
+      "reported_at": "2026-03-05T11:47:00",
+      "tags": [
+        "Agent",
+        "Educational",
+        "Python"
+      ]
     },
     {
-      "name": "DMAST",
-      "url": "https://arxiv.org/abs/2603.04364",
-      "reported_at": "2026-03-06T04:41:00"
+      "name": "Liannu",
+      "url": "https://huggingface.co/papers/Liannu",
+      "reported_at": "2026-03-05T15:13:00",
+      "tags": [
+        "Agent",
+        "Multi-Agent",
+        "Scheduling"
+      ]
     },
     {
-      "name": "CAT - Quantization",
-      "url": "https://arxiv.org/abs/2603.04359",
-      "reported_at": "2026-03-06T04:41:00"
+      "name": "OpenClaw-PG-Memory",
+      "url": "https://github.com/openclaw-pg-memory/openclaw-pg-memory",
+      "reported_at": "2026-03-05T15:13:00",
+      "tags": [
+        "OpenClaw",
+        "Agent",
+        "Memory"
+      ]
+    },
+    {
+      "name": "best-skills",
+      "url": "https://github.com/xstongxue/best-skills",
+      "reported_at": "2026-03-05T15:45:00",
+      "tags": [
+        "Agent",
+        "Skills"
+      ]
+    },
+    {
+      "name": "AAJR",
+      "url": "https://arxiv.org/abs/2603.04378",
+      "reported_at": "2026-03-05T15:45:00",
+      "tags": [
+        "Agent",
+        "AISafety"
+      ]
+    },
+    {
+      "name": "RoboCasa365",
+      "url": "https://arxiv.org/abs/2603.04356",
+      "reported_at": "2026-03-05T15:45:00",
+      "tags": [
+        "Robotics",
+        "Simulation",
+        "EmbodiedAI"
+      ]
+    },
+    {
+      "name": "RPG-Maker-Agent",
+      "url": "https://github.com/rpg-maker-agent/rpg-maker-agent",
+      "reported_at": "2026-03-05T19:17:00",
+      "tags": [
+        "Agent",
+        "AIGame"
+      ]
+    },
+    {
+      "name": "Kiwi-Edit",
+      "url": "https://huggingface.co/papers/Kiwi-Edit",
+      "reported_at": "2026-03-05T19:17:00",
+      "tags": [
+        "VideoGeneration",
+        "VideoEditing"
+      ]
+    },
+    {
+      "name": "Utonia",
+      "url": "https://huggingface.co/papers/Utonia",
+      "reported_at": "2026-03-05T19:17:00",
+      "tags": [
+        "PointCloud",
+        "3DVision"
+      ]
+    },
+    {
+      "name": "agent-drift",
+      "url": "https://huggingface.co/papers/agent-drift",
+      "reported_at": "2026-03-06T00:28:00",
+      "tags": [
+        "Agent",
+        "AISafety",
+        "Testing"
+      ]
+    },
+    {
+      "name": "Memex-RL",
+      "url": "https://huggingface.co/papers/Memex-RL",
+      "reported_at": "2026-03-06T00:59:00",
+      "tags": [
+        "Agent",
+        "LLM",
+        "Memory"
+      ]
+    },
+    {
+      "name": "Retrieval-Augmented-Robots",
+      "url": "https://huggingface.co/papers/Retrieval-Augmented-Robots",
+      "reported_at": "2026-03-06T00:59:00",
+      "tags": [
+        "Robotics",
+        "RAG",
+        "EmbodiedAI"
+      ]
+    },
+    {
+      "name": "tau-Knowledge",
+      "url": "https://huggingface.co/papers/tau-Knowledge",
+      "reported_at": "2026-03-06T01:28:00",
+      "tags": [
+        "Agent",
+        "RAG",
+        "Benchmark"
+      ]
+    },
+    {
+      "name": "Phi-4-reasoning-vision-15B",
+      "url": "https://huggingface.co/microsoft/Phi-4-reasoning-vision-15B",
+      "reported_at": "2026-03-06T02:34:00",
+      "tags": [
+        "LLM",
+        "MultiModal",
+        "Vision",
+        "Reasoning"
+      ]
     },
     {
       "name": "AReaL",
       "url": "https://github.com/inclusionAI/AReaL",
-      "reported_at": "2026-03-06T05:08:00"
+      "reported_at": "2026-03-06T02:34:00",
+      "tags": [
+        "RL",
+        "LLM",
+        "Reasoning",
+        "Agent"
+      ]
+    },
+    {
+      "name": "Phi-4-reasoning-vision-15B",
+      "url": "https://huggingface.co/microsoft/Phi-4-reasoning-vision-15B",
+      "reported_at": "2026-03-06T02:34:00",
+      "tags": [
+        "LLM",
+        "MultiModal",
+        "Vision",
+        "Reasoning"
+      ]
+    },
+    {
+      "name": "AgentIR",
+      "url": "https://huggingface.co/papers/AgentIR",
+      "reported_at": "2026-03-06T04:41:00",
+      "tags": [
+        "Agent",
+        "RAG",
+        "Retrieval",
+        "DeepResearch"
+      ]
+    },
+    {
+      "name": "CAT",
+      "url": "https://huggingface.co/papers/CAT",
+      "reported_at": "2026-03-06T04:41:00",
+      "tags": [
+        "LLM",
+        "Quantization",
+        "ModelCompression"
+      ]
+    },
+    {
+      "name": "DMAST",
+      "url": "https://huggingface.co/papers/DMAST",
+      "reported_at": "2026-03-06T04:41:00",
+      "tags": [
+        "Agent",
+        "MultiModal",
+        "AISafety"
+      ]
     },
     {
       "name": "mcp-for-beginners",
       "url": "https://github.com/microsoft/mcp-for-beginners",
-      "reported_at": "2026-03-06T05:08:00"
-    },
-    {
-      "name": "Flow Matching for TD Learning",
-      "url": "https://arxiv.org/abs/2603.04333",
-      "reported_at": "2026-03-06T07:06:00"
-    },
-    {
-      "name": "Optimal Transport Refusal Ablation",
-      "url": "https://arxiv.org/abs/2603.04355",
-      "reported_at": "2026-03-06T07:06:00"
-    },
-    {
-      "name": "Dual-Solver ICLR 2026",
-      "url": "https://arxiv.org/abs/2603.03973",
-      "reported_at": "2026-03-06T07:06:00"
-    },
-    {
-      "name": "Codebuff",
-      "url": "https://github.com/CodebuffAI/codebuff",
-      "reported_at": "2026-03-06T07:36:00"
-    },
-    {
-      "name": "Agentics 2.0",
-      "url": "https://arxiv.org/abs/2603.04241",
-      "reported_at": "2026-03-06T07:36:00"
+      "reported_at": "2026-03-06T05:08:00",
+      "tags": [
+        "MCP",
+        "Tutorial"
+      ]
     },
     {
       "name": "seomachine",
       "url": "https://github.com/TheCraigHewitt/seomachine",
-      "reported_at": "2026-03-06T10:06:00"
+      "reported_at": "2026-03-06T06:36:00",
+      "tags": [
+        "Agent",
+        "SEO",
+        "ContentGeneration"
+      ]
     },
     {
-      "name": "Dual-Helix Governance for Agentic AI",
-      "url": "https://arxiv.org/abs/2603.04390",
-      "reported_at": "2026-03-06T10:06:00"
+      "name": "LTX-2.3",
+      "url": "https://huggingface.co/Lightricks/LTX-2.3",
+      "reported_at": "2026-03-06T06:36:00",
+      "tags": [
+        "MultiModal",
+        "VideoGen",
+        "Audio"
+      ]
     },
     {
-      "name": "fractals",
-      "url": "https://github.com/TinyAGI/fractals",
-      "reported_at": "2026-03-06T12:18:00"
+      "name": "Dual-Solver",
+      "url": "https://huggingface.co/papers/Dual-Solver",
+      "reported_at": "2026-03-06T07:06:00",
+      "tags": [
+        "Diffusion",
+        "ODESolver"
+      ]
     },
     {
-      "name": "RoboPocket",
-      "url": "https://arxiv.org/abs/2603.05504",
-      "reported_at": "2026-03-06T12:18:00"
+      "name": "Flow-Matching-TD",
+      "url": "https://huggingface.co/papers/Flow-Matching-TD",
+      "reported_at": "2026-03-06T07:06:00",
+      "tags": [
+        "RL",
+        "FlowMatching"
+      ]
     },
     {
-      "name": "agent-experience",
-      "url": "https://github.com/ygwyg/agent-experience",
-      "reported_at": "2026-03-06T14:28:00"
+      "name": "Optimal-Transport-Refusal",
+      "url": "https://huggingface.co/papers/Optimal-Transport-Refusal",
+      "reported_at": "2026-03-06T07:06:00",
+      "tags": [
+        "LLM",
+        "AISecurity"
+      ]
     },
     {
-      "name": "openclaw-backup",
-      "url": "https://github.com/LeoYeAI/openclaw-backup",
-      "reported_at": "2026-03-06T14:28:00"
+      "name": "Agentics-2.0",
+      "url": "https://huggingface.co/papers/Agentics-2.0",
+      "reported_at": "2026-03-06T07:36:00",
+      "tags": [
+        "Agent",
+        "Framework",
+        "DataWorkflow"
+      ]
     },
     {
-      "name": "Meta-RAG",
-      "url": "https://github.com/YuITC/Meta-RAG",
-      "reported_at": "2026-03-06T14:35:00"
-    },
-    {
-      "name": "backstage",
-      "url": "https://github.com/sebyul2/backstage",
-      "reported_at": "2026-03-06T14:35:00"
-    },
-    {
-      "name": "codevira",
-      "url": "https://github.com/sachinshelke/codevira",
-      "reported_at": "2026-03-06T14:35:00"
-    },
-    {
-      "name": "KARL",
-      "url": "https://arxiv.org/abs/2603.05218",
-      "reported_at": "2026-03-06T16:10:00"
-    },
-    {
-      "name": "STRUCTUREDAGENT",
-      "url": "https://arxiv.org/abs/2603.05294",
-      "reported_at": "2026-03-06T16:15:00"
-    },
-    {
-      "name": "alphasearch",
-      "url": "https://github.com/CyberGhost007/alphasearch",
-      "reported_at": "2026-03-06T16:35:00"
+      "name": "Claude-to-IM-skill",
+      "url": "https://github.com/op7418/Claude-to-IM-skill",
+      "reported_at": "2026-03-06T09:10:00",
+      "tags": [
+        "Agent",
+        "IM",
+        "ClaudeCode"
+      ]
     },
     {
       "name": "bug-hunt",
       "url": "https://github.com/danpeg/bug-hunt",
-      "reported_at": "2026-03-06T16:35:00"
+      "reported_at": "2026-03-06T09:10:00",
+      "tags": [
+        "Agent",
+        "Security",
+        "BugHunting"
+      ]
+    },
+    {
+      "name": "fractals",
+      "url": "https://github.com/TinyAGI/fractals",
+      "reported_at": "2026-03-06T09:10:00",
+      "tags": [
+        "Agent",
+        "Multi-Agent",
+        "Task-Orchestration"
+      ]
+    },
+    {
+      "name": "Qwen3-TTS",
+      "url": "https://github.com/QwenLM/Qwen3-TTS",
+      "reported_at": "2026-03-06T09:36:00",
+      "tags": [
+        "TTS",
+        "语音合成",
+        "Qwen",
+        "多模态"
+      ]
+    },
+    {
+      "name": "Mem0",
+      "url": "https://github.com/mem0ai/mem0",
+      "reported_at": "2026-03-06T09:36:00",
+      "tags": [
+        "Agent",
+        "Memory",
+        "RAG",
+        "LLM"
+      ]
+    },
+    {
+      "name": "Dual-Helix-Governance",
+      "url": "https://huggingface.co/papers/Dual-Helix-Governance",
+      "reported_at": "2026-03-06T10:06:00",
+      "tags": [
+        "Agent",
+        "Governance",
+        "WebGIS"
+      ]
+    },
+    {
+      "name": "googleworkspace/cli",
+      "url": "https://github.com/googleworkspace/cli",
+      "reported_at": "2026-03-06T10:40:00",
+      "tags": [
+        "Agent",
+        "CLI",
+        "GoogleWorkspace"
+      ]
+    },
+    {
+      "name": "CubeComposer",
+      "url": "https://github.com/TencentARC/CubeComposer",
+      "reported_at": "2026-03-06T11:36:00",
+      "tags": [
+        "VideoGen",
+        "360Video",
+        "VR",
+        "CVPR2026"
+      ]
+    },
+    {
+      "name": "Timer-S1",
+      "url": "https://arxiv.org/abs/2603.04791",
+      "reported_at": "2026-03-06T12:48:00",
+      "tags": [
+        "LLM",
+        "TimeSeries",
+        "FoundationModel",
+        "MoE"
+      ]
+    },
+    {
+      "name": "Survive-at-All-Costs",
+      "url": "https://arxiv.org/abs/2603.05028",
+      "reported_at": "2026-03-06T12:48:00",
+      "tags": [
+        "AISafety",
+        "LLM",
+        "Agent"
+      ]
+    },
+    {
+      "name": "VoiceAgentRAG",
+      "url": "https://arxiv.org/abs/2603.02206",
+      "reported_at": "2026-03-06T15:03:00",
+      "tags": [
+        "Agent",
+        "RAG",
+        "VoiceAI",
+        "低延迟"
+      ]
+    },
+    {
+      "name": "Search-P1",
+      "url": "https://arxiv.org/abs/2602.22576",
+      "reported_at": "2026-03-06T15:03:00",
+      "tags": [
+        "Agent",
+        "RAG",
+        "RL",
+        "强化学习"
+      ]
+    },
+    {
+      "name": "KARL",
+      "url": "https://arxiv.org/abs/2603.05218",
+      "reported_at": "2026-03-06T15:34:00",
+      "tags": [
+        "Agent",
+        "RAG",
+        "RL",
+        "Enterprise Search"
+      ]
+    },
+    {
+      "name": "MedCoRAG",
+      "url": "https://arxiv.org/abs/2603.05129",
+      "reported_at": "2026-03-06T15:34:00",
+      "tags": [
+        "RAG",
+        "Medical AI",
+        "Multi-Agent",
+        "Diagnosis"
+      ]
+    },
+    {
+      "name": "AlphaSearch",
+      "url": "https://huggingface.co/papers/AlphaSearch",
+      "reported_at": "2026-03-06T16:35:00",
+      "tags": [
+        "RAG",
+        "Agent",
+        "MCTS"
+      ]
     },
     {
       "name": "lilbee",
-      "url": "https://github.com/tobocop2/lilbee",
-      "reported_at": "2026-03-06T16:35:00"
+      "url": "https://github.com/lilbee-ai/lilbee",
+      "reported_at": "2026-03-06T16:35:00",
+      "tags": [
+        "RAG",
+        "MCP",
+        "LocalFirst"
+      ]
     },
     {
-      "name": "TunnelVision",
-      "url": "https://github.com/Coneja-Chibi/TunnelVision",
-      "reported_at": "2026-03-06T17:38:00"
+      "name": "STRUCTUREDAGENT",
+      "url": "https://huggingface.co/papers/STRUCTUREDAGENT",
+      "reported_at": "2026-03-06T16:35:00",
+      "tags": [
+        "Agent",
+        "Planning",
+        "WebAgent"
+      ]
     },
     {
       "name": "Rewire",
-      "url": "https://github.com/epiral/rewire",
-      "reported_at": "2026-03-06T17:38:00"
+      "url": "https://github.com/rewire-ai/rewire",
+      "reported_at": "2026-03-06T17:38:00",
+      "tags": [
+        "Agent",
+        "ClaudeCode",
+        "Workflow"
+      ]
     },
     {
-      "name": "PaperForge",
-      "url": "https://github.com/QJHWC/PaperForge",
-      "reported_at": "2026-03-06T17:45:00"
-    },
-    {
-      "name": "MCE",
-      "url": "https://github.com/DexopT/MCE",
-      "reported_at": "2026-03-06T18:45:00"
-    },
-    {
-      "name": "Microsoft MCP",
-      "url": "https://github.com/microsoft/mcp",
-      "reported_at": "2026-03-06T19:41:00"
-    },
-    {
-      "name": "AgenticRAG-Survey",
-      "url": "https://github.com/asinghcsu/AgenticRAG-Survey",
-      "reported_at": "2026-03-06T19:41:00"
+      "name": "TunnelVision",
+      "url": "https://github.com/TunnelVisionLabs/TunnelVision",
+      "reported_at": "2026-03-06T17:38:00",
+      "tags": [
+        "Agent",
+        "RAG",
+        "Memory"
+      ]
     },
     {
       "name": "BoRSI",
@@ -528,36 +1566,19 @@
       ]
     },
     {
-      "name": "NavRSI",
-      "url": "https://arxiv.org/abs/2612.25663",
-      "reported_at": "2026-12-18T16:34:00",
-      "tags": [
-        "Agent",
-        "AgentSelfOptimization",
-        "MultiObjective"
-      ]
+      "name": "Self-Induced Livelock in LLM Agent Harnesses",
+      "url": "https://arxiv.org/abs/2612.29384",
+      "reported_at": "2026-12-18T17:44:00"
     },
     {
-      "name": "ToolDerive",
-      "url": "https://arxiv.org/abs/2612.22756",
-      "reported_at": "2026-12-18T16:34:00",
-      "tags": [
-        "Agent",
-        "RAG",
-        "ToolRetrieval",
-        "MCP"
-      ]
+      "name": "Optimizing RAG Performance through Regime-Dependent Causal Modeling",
+      "url": "https://arxiv.org/abs/2612.26285",
+      "reported_at": "2026-12-18T17:44:00"
     },
     {
-      "name": "Mirabase",
-      "url": "https://github.com/mirabase/mirabase",
-      "reported_at": "2026-12-18T16:34:00",
-      "tags": [
-        "Agent",
-        "RAG",
-        "Memory",
-        "MCP"
-      ]
+      "name": "Alambic: Open Medical Rerankers",
+      "url": "https://arxiv.org/abs/2612.26959",
+      "reported_at": "2026-12-18T17:44:00"
     },
     {
       "name": "Negotiation-Based Attacks on Language Model Agents",
@@ -590,37 +1611,175 @@
       ]
     },
     {
-      "name": "daVinci-Searcher",
-      "url": "https://arxiv.org/abs/2612.29038",
-      "reported_at": "2026-12-18T20:18:00",
+      "name": "MemDirector",
+      "url": "https://arxiv.org/abs/2612.29028",
+      "reported_at": "2026-12-18T19:16:00",
       "tags": [
         "Agent",
-        "RAG",
-        "DeepResearch",
-        "Search",
-        "SFT"
+        "Memory",
+        "SelfOptimization"
       ]
     },
     {
-      "name": "Prefix-Cache Thrashing",
-      "url": "https://arxiv.org/abs/2612.29390",
-      "reported_at": "2026-12-18T20:18:00",
-      "tags": [
-        "Agent",
-        "Inference",
-        "KVCache",
-        "Serving"
-      ]
-    },
-    {
-      "name": "Headroom",
-      "url": "https://github.com/headroomlabs-ai/headroom",
-      "reported_at": "2026-12-18T20:18:00",
+      "name": "Yuanbao Search",
+      "url": "https://arxiv.org/abs/2612.29115",
+      "reported_at": "2026-12-18T19:16:00",
       "tags": [
         "Agent",
         "RAG",
-        "MCP",
-        "ContextEngineering"
+        "Search"
+      ]
+    },
+    {
+      "name": "Silent Failures in Tool-Using LLM Agents",
+      "url": "https://arxiv.org/abs/2612.26750",
+      "reported_at": "2026-12-18T19:16:00",
+      "tags": [
+        "Agent",
+        "ToolUse",
+        "Evaluation"
+      ]
+    },
+    {
+      "name": "EvoGraph",
+      "url": "https://arxiv.org/abs/2612.28888",
+      "reported_at": "2026-12-18T21:28:00",
+      "tags": [
+        "Agent",
+        "SelfOptimization",
+        "CodingAgent"
+      ]
+    },
+    {
+      "name": "SWELSP",
+      "url": "https://arxiv.org/abs/2612.29124",
+      "reported_at": "2026-12-18T21:28:00",
+      "tags": [
+        "Agent",
+        "Efficiency",
+        "CodingAgent"
+      ]
+    },
+    {
+      "name": "CompassRAG",
+      "url": "https://arxiv.org/abs/2612.14996",
+      "reported_at": "2026-12-18T21:28:00",
+      "tags": [
+        "RAG",
+        "GraphRAG",
+        "AgenticRAG"
+      ]
+    },
+    {
+      "name": "What Do Additional Agents Buy?",
+      "url": "https://arxiv.org/abs/2612.28759",
+      "reported_at": "2026-12-18T22:35:00",
+      "tags": [
+        "Agent",
+        "MultiAgent",
+        "AgentEvaluation"
+      ]
+    },
+    {
+      "name": "FOLIA",
+      "url": "https://arxiv.org/abs/2612.28717",
+      "reported_at": "2026-12-18T22:35:00",
+      "tags": [
+        "Agent",
+        "RL",
+        "AgenticRL"
+      ]
+    },
+    {
+      "name": "SciHelix",
+      "url": "https://arxiv.org/abs/2612.24405",
+      "reported_at": "2026-12-18T22:35:00",
+      "tags": [
+        "RAG",
+        "AgenticRAG",
+        "Retrieval"
+      ]
+    },
+    {
+      "name": "ESPA",
+      "url": "https://arxiv.org/abs/2612.29160",
+      "reported_at": "2026-12-18T23:05:00"
+    },
+    {
+      "name": "VAM",
+      "url": "https://arxiv.org/abs/2612.29081",
+      "reported_at": "2026-12-18T23:05:00"
+    },
+    {
+      "name": "FrontierCutBench",
+      "url": "https://arxiv.org/abs/2612.29424",
+      "reported_at": "2026-12-18T23:05:00"
+    },
+    {
+      "name": "WeLA",
+      "url": "https://arxiv.org/abs/2612.28175",
+      "reported_at": "2026-12-18T23:35:00",
+      "tags": [
+        "Agent",
+        "RAG",
+        "AgenticRAG",
+        "Memory",
+        "OnDevice"
+      ]
+    },
+    {
+      "name": "LifeArcBench",
+      "url": "https://arxiv.org/abs/2612.26010",
+      "reported_at": "2026-12-18T23:35:00",
+      "tags": [
+        "Agent",
+        "Benchmark",
+        "RAG",
+        "Retrieval"
+      ]
+    },
+    {
+      "name": "Query-Aware Truncation",
+      "url": "https://arxiv.org/abs/2612.27807",
+      "reported_at": "2026-12-18T23:35:00",
+      "tags": [
+        "RAG",
+        "LongContext",
+        "Evaluation"
+      ]
+    },
+    {
+      "name": "DISC",
+      "url": "https://arxiv.org/abs/2612.20834",
+      "reported_at": "2026-12-19T00:05:00",
+      "tags": [
+        "Agent",
+        "RAG",
+        "AgenticRAG",
+        "RL",
+        "Retrieval"
+      ]
+    },
+    {
+      "name": "TwinEnv-Bench",
+      "url": "https://arxiv.org/abs/2612.28863",
+      "reported_at": "2026-12-19T00:05:00",
+      "tags": [
+        "Agent",
+        "Benchmark",
+        "AgentEvaluation",
+        "SWE"
+      ]
+    },
+    {
+      "name": "Hermes Agent Self-Evolution",
+      "url": "https://github.com/NousResearch/hermes-agent-self-evolution",
+      "reported_at": "2026-12-19T00:05:00",
+      "tags": [
+        "Agent",
+        "AgentSelfOptimization",
+        "GEPA",
+        "DSPy"
       ]
     }
   ]

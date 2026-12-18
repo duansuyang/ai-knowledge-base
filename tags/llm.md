@@ -15,3 +15,4 @@
 
 
 - [Query-Aware Truncation](./_posts/2026-12-18-2335-query-aware-truncation.md) - 32K-262K 窗口下的长上下文溢出策略研究 (2026-12-18)
+- [Hermes Agent Self-Evolution](./_posts/2026-12-19-0005-hermes-agent-self-evolution.md) - DSPy+GEPA 提示演化，$2-10/次，无需 GPU (2026-12-19)

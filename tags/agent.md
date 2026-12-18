@@ -42,3 +42,6 @@ description: Agent/IAG 相关项目索引
 - [WeLA](./_posts/2026-12-18-2335-wela.md) - 端侧个人 Agent 的可验证证据瓶颈与证据台账 (2026-12-18)
 - [LifeArcBench](./_posts/2026-12-18-2335-lifearcbench.md) - 个人 Agent 长周期日常委托基准，825 天连续情节 (2026-12-18)
 - [Query-Aware Truncation](./_posts/2026-12-18-2335-query-aware-truncation.md) - Agent 上下文溢出的 query-aware 截断策略与评测规范 (2026-12-18)
+- [DISC](./_posts/2026-12-19-0005-disc.md) - 检索与推理解耦双策略，4 个多跳 QA 基准全面超 Search-R1/StepSearch/GiGPO (2026-12-19)
+- [TwinEnv-Bench](./_posts/2026-12-19-0005-twinenv-bench.md) - 反事实孪生沙盒评测，换个宿主环境 99.0%→48.3% (2026-12-19)
+- [Hermes Agent Self-Evolution](./_posts/2026-12-19-0005-hermes-agent-self-evolution.md) - GEPA 自动改写 SKILL.md，只认统计显著的改进 (2026-12-19)

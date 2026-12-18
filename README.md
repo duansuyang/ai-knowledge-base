@@ -16,6 +16,10 @@
 
 ## 最近更新
 
+- 2026-12-19: [DISC](./_posts/2026-12-19-0005-disc.md) - 检索与推理解耦双策略，4 个多跳 QA 基准全面领先，AAAI-27 主会
+- 2026-12-19: [TwinEnv-Bench](./_posts/2026-12-19-0005-twinenv-bench.md) - 反事实孪生沙盒，换宿主环境 99.0%→48.3%，98.8% 失败在基线可过
+- 2026-12-19: [Hermes Agent Self-Evolution](./_posts/2026-12-19-0005-hermes-agent-self-evolution.md) - GEPA 自动改写 SKILL.md，只认统计显著的改进
+
 - 2026-12-18: [WeLA](./_posts/2026-12-18-2335-wela.md) - 可寻址证据台账 + 证据角色分类器，端侧个人 Agent 六项指标 +26.8%
 - 2026-12-18: [LifeArcBench](./_posts/2026-12-18-2335-lifearcbench.md) - 长周期日常委托基准，给对 1-2 条源记录即 +28~53pp
 - 2026-12-18: [Query-Aware Truncation](./_posts/2026-12-18-2335-query-aware-truncation.md) - 长上下文评测须报证据召回率，中间截断扭曲结论
