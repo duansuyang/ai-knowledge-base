@@ -1,5 +1,7 @@
 # rag
 
+- [Headroom](./_posts/2026-12-18-2018-headroom.md) - RAG chunk 进入 prompt 前压缩，QA/工具调用准确率无下降 (2026-12-18)
+
 - [Yuanbao Search](./_posts/2026-12-18-1916-yuanbao-search.md) - Query-Specific Rubric 统一检索/排序/集合选择，FineGist 压缩，端到端 +11.3% (2026-12-18)
 
 - [GeoPres](./_posts/2026-12-18-1811-geopres.md) - 10 分钟训练线性映射，embedding 75% 降维几乎无损 (2026-12-18)

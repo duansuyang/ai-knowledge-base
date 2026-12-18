@@ -588,6 +588,40 @@
         "MCP",
         "AISafety"
       ]
+    },
+    {
+      "name": "daVinci-Searcher",
+      "url": "https://arxiv.org/abs/2612.29038",
+      "reported_at": "2026-12-18T20:18:00",
+      "tags": [
+        "Agent",
+        "RAG",
+        "DeepResearch",
+        "Search",
+        "SFT"
+      ]
+    },
+    {
+      "name": "Prefix-Cache Thrashing",
+      "url": "https://arxiv.org/abs/2612.29390",
+      "reported_at": "2026-12-18T20:18:00",
+      "tags": [
+        "Agent",
+        "Inference",
+        "KVCache",
+        "Serving"
+      ]
+    },
+    {
+      "name": "Headroom",
+      "url": "https://github.com/headroomlabs-ai/headroom",
+      "reported_at": "2026-12-18T20:18:00",
+      "tags": [
+        "Agent",
+        "RAG",
+        "MCP",
+        "ContextEngineering"
+      ]
     }
   ]
 }

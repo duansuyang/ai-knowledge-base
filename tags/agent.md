@@ -24,5 +24,6 @@ description: Agent/IAG 相关项目索引
 - [PaperForge](./_posts/2026-03-06-1745-PaperForge.md) - 端到端 AI 学术论文写作系统 (2026-03-06)
 - [Google Workspace CLI](./_posts/2026-03-06-1040-google-workspace-cli.md) - Google官方AI Agent CLI工具 (2026-03-06)
 - [ChronoH](./_posts/2026-03-05-0041-chronoh.md) - 长时运行 Agent 任务的开发框架 (2026-03-05)
-
-
+- [daVinci-Searcher](./_posts/2026-12-18-2018-davinci-searcher.md) - 2000 条轨迹纯 SFT 训出深度研究 Agent，BrowseComp 66.4% (2026-12-18)
+- [Prefix-Cache Thrashing](./_posts/2026-12-18-2018-prefix-cache-thrashing.md) - 多轮 Agent 前缀缓存抖动，延迟放大 20-35 倍与准入控制 (2026-12-18)
+- [Headroom](./_posts/2026-12-18-2018-headroom.md) - Agent 上下文压缩层，工具输出/RAG chunk 压缩 21-57% (2026-12-18)

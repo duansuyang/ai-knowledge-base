@@ -15,6 +15,10 @@
 - [Memory](./tags/memory.md)
 
 ## 最近更新
+- 2026-12-18: [daVinci-Searcher](./_posts/2026-12-18-2018-davinci-searcher.md) - 2000 条轨迹纯 SFT 训出深度研究 Agent，BrowseComp 66.4%
+- 2026-12-18: [Prefix-Cache Thrashing](./_posts/2026-12-18-2018-prefix-cache-thrashing.md) - 多轮 Agent 前缀缓存抖动真相与准入控制
+- 2026-12-18: [Headroom](./_posts/2026-12-18-2018-headroom.md) - Agent 上下文压缩层，RAG chunk/工具输出省 21-57% token
+
 - 2026-12-18: [MemDirector](./_posts/2026-12-18-1916-memdirector.md) - 记忆管理变成可学习的策略路由，MemoryAgentBench +17.5pp
 - 2026-12-18: [Yuanbao Search](./_posts/2026-12-18-1916-yuanbao-search.md) - 腾讯为 LLM Agent 做的搜索，端到端答案质量 +11.3%
 - 2026-12-18: [Silent Failures](./_posts/2026-12-18-1916-silent-failures.md) - 工具悄悄失效时 Agent 会自信答错，开思考可降 52%→12.7%
