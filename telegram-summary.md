@@ -59,3 +59,20 @@ Agent 自动改写自己的 SKILL.md，但只认统计显著的改进。
 🏷️ 标签: #Agent #AgentSelfOptimization #GEPA #DSPy #PromptEvolution
 📊 亮点: Nous Research，GitHub Python 周榜 **6,000★ / 737 fork** | DSPy + GEPA 反射式进化搜索，**无需 GPU**，单次运行 **$2-10** | 只有增益为正 + 配对置换检验 **p<0.05** + 全护栏过才算 improved（退出码 0/1/3/4），`--apply` 只在 improved 时落盘 | 护栏：保留基线 **≥80%** 命令/参数/片段，改 Warning/Never 行直接失败 | 关键词代理涨幅记 `proxy_gain` 退出码 3，不算改进 | 公开负结果：加 4 个 demo 在 Opus 5.5 / Astra 6.3 上 JSON 匹配 **11→11** 零提升，账单反涨 46~73%
 🔗 https://github.com/NousResearch/hermes-agent-self-evolution
+
+## 2026-12-19 00:35 — Agent + RAG 专项
+
+### 🔬 CLAREX
+多智能体 + 图式经验记忆，把波斯语法律检索从 53.8% 拉到 66.6%。Recall@5 66.6%（+12.8pp），去掉双图重排崩到 30.8%；三条文复杂查询下经验记忆 Recall 44.7%→17.0%；律考准确率 33.0%→40.0%。
+https://arxiv.org/abs/2612.25402
+`#Agent #RAG #AgenticRAG #GraphRAG #MultiAgent`
+
+### 🔬 MA-BPTT
+可微单体世界模型复制成团队模型 + BPTT 信用分配。2000 个 G1 人形拼字覆盖率 93% vs MAPPO 1%；30v30 对向通行 4h 达 93% 而 MAPPO 8h 仍 0%；同模型内"求导→似然比估计"性能归零。
+https://arxiv.org/abs/2612.29267
+`#Agent #MultiAgent #RL #Robotics #WorldModel`
+
+### 🔬 OpenAI Plugins
+65 个官方 Codex 插件，MCP + Skills + Sub-agents + Hooks 统一打包。11,875 Stars，60+ SaaS 集成，三档能力面。
+https://github.com/openai/plugins
+`#Agent #MCP #Skills #ToolUse`
