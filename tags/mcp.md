@@ -5,6 +5,8 @@ description: Model Context Protocol 相关项目索引
 
 # MCP 相关项目
 
+- [OpenAI Plugins](./_posts/2026-12-19-0035-openai-plugins.md) - 官方插件契约：plugin.json + .mcp.json + skills + agents + hooks (2026-12-19)
+
 ## 最新更新
 - [Decepticon](./_posts/2026-12-18-1811-decepticon.md) - 可挂载到 Claude Code/Codex 的红队 MCP Server + PyPI SDK (2026-12-18)
 
