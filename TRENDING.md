@@ -1,66 +1,60 @@
-# AI 前沿技术追踪报告 - 2026-12-18 16:34 (Agent + RAG 专项)
+# AI 前沿技术追踪报告 - 2026-12-18 17:44 (Agent + RAG 专项)
 
 ## 本次发现
 
-### 🔬 NavRSI - 多目标 Agent 自我改进的帕累托导航
+### 🔬 Self-Induced Livelock - Agent harness 的"自诱导活锁"
 
-**项目概述**: 用演化的帕累托前沿决定"该往哪优化"，用 NavSkill 经验库决定"该怎么改"，同时改进效用/安全/Token/工具调用四个目标。
+**项目概述**: 把 LLM 换成脚本后，Agent 卡死的元凶浮出水面：上下文压缩挤掉刚读的文件 → 重读 → 再次触发压缩，无限循环且预算烧光。
 
 **核心亮点**:
-- 30 个设置中 23 个取得最高超体积（HV），较最强基线中位 +23%
-- 定位两个瓶颈：修改成功率仅 59%，安全目标上仅 17%
-- 跨基准迁移 10/10 优于目标基准最佳 harness
+- 在 6 个真实 harness（pi / Hermes / OpenHands / opencode / Codex CLI / **OpenClaw**）复现活锁
+- Hermes 一次跑掉 **1.32 亿** prompt token，pi 5198 万，Codex CLI 2926 万
+- 事前注册预测命中 **60/62**；开发扫描 538 次运行匹配 526 次
+- 所有护栏败在同一模式：检测到问题后重置计数，而循环里的下一次"成功回复"把计数清零
+- Governor 监控器：48/48 活锁拦下、48/48 对照放行，token −86.8%~−99.8%
+- 工业影响：20 个 harness 的 6011 份 issue 中 2452 份与循环相关，2025Q1→2026Q3 占比翻倍
 
-**标签**: #Agent #AgentSelfOptimization #RSI #MultiObjective #Safety
-**链接**: https://arxiv.org/abs/2612.25663
+**标签**: #Agent #AgentSelfOptimization #ContextCompaction #AgentHarness #Reliability #AISafety
+**链接**: https://arxiv.org/abs/2612.29384
 
 ---
 
-### 🔬 ToolDerive - 从相关性到执行：LLM Agent 的主动工具发现
+### 🔬 RAG 因果建模 - 用 SCM 做 RAG 配置反事实寻优
 
-**项目概述**: 把工具检索从语义匹配升级为执行依赖驱动——卡住时从目标反推缺失输入，检索"生产者"工具。
+**项目概述**: 把 RAG 配置空间建成 regime-dependent 结构因果模型，用 315 次实验拟合响应函数，再反事实推演"该换哪个组件"。
 
 **核心亮点**:
-- 命名「前置暴露-选择鸿沟」：给 LLM 看执行依赖，选中前沿的概率仅 19.9%
-- 端到端 PlanBench-XL 完成率 70.7% vs BRIA 17.3%、MCP-Zero 13.3%
-- 干净归因：同一状态同一查询，仅换目标选择者 → 8.3% → 56.7%
+- 拟合质量 R²=0.9318 / RMSE=0.0078 / MAE=0.0062，abduction 步骤可精确重建观测结果
+- **切块策略 100% 覆盖**、90.48% 配置为正效应，均值 +1.67pp —— 普适性最强
+- **重排器选型均值增益仅 +0.11pp**（保留备选的平均效应≈0）—— 反直觉
+- LLM 选型收益最大（+2.12pp）但只覆盖 52% 配置、std 2.48pp，极不稳定
+- 明确警告：不存在全局最优组件配置，效果强依赖当前 regime
 
-**标签**: #Agent #RAG #ToolRetrieval #MCP #AgenticRAG
-**链接**: https://arxiv.org/abs/2612.22756
+**标签**: #RAG #RAGSelfOptimization #CausalInference #Chunking #Reranking #AutoTuning
+**链接**: https://arxiv.org/abs/2612.26285
 
 ---
 
-### 🔬 Mirabase - 开源的 Agent 上下文系统
+### 🔬 Alambic - CPU 跑得动的开源生物医学重排器
 
-**项目概述**: 版本化文件 + 知识库 + 长期记忆 + Context Compiler，一个引擎让多个 Agent 通过 MCP 共享同一份带引用的上下文。
+**项目概述**: 把 4B 生物医学重排器蒸馏成 68M/120M/310M 三档纯 CPU 小模型，Apache-2.0 发布权重。
 
 **核心亮点**:
-- LoCoMo 输入 token 31,299 → 5,510（−82.4%），准确率保持 96.3%
-- 记忆准确率 82.21%，优于 MemOS 80.76%、Mem0 64.20%
-- 工程完整度极高：SDK、框架集成、MCP server、Helm、CodeQL、Scorecard
+- 120M 的 M 档 HAKARI **43.6**，反超 Qwen3-Reranker-0.6B（41.5）等 5–12 倍大的对手
+- 68M 的 S 档 39.3 分，**高于所有 ≤568M 的开源重排器**
+- 310M 的 L 档保留 4B 教师 93% 质量、参数少 13 倍，临床试验检索持平
+- 合成对比查询 +0.025 nDCG@10，而多加 9.6 万条 QA 列表**增益不显著**
+- 双教师集成增益可预测（R²=0.80–0.89）；**对学生模型，强教师单独 ≥ 任意组合，弱老师有害**
+- 早退出让 M/L 比同档 Ettin 快 22%–39%
 
-**标签**: #Agent #RAG #Memory #MCP #ContextEngineering #SelfHosted
-**链接**: https://github.com/mirabase/mirabase
+**标签**: #RAG #Reranking #Embedding #HuggingFace #BioMedical #Inference
+**链接**: https://arxiv.org/abs/2612.26959
 
 ---
 
-## 本轮观察
+## 观察
 
-今天这一轮三个项目指向同一个主题：**Agent 的瓶颈正在从"模型能力"转向"控制结构"**。
+本轮三个项目从三个角度指向同一件事：**系统的失败往往不在模型，而在组件之间的接口。**
+活锁是 harness 的压缩策略与任务结构打架；RAG 因果论文说配置效应高度依赖 regime，"抄别人的配置"注定时灵时不灵；Alambic 说难负例的构造方式比堆数据重要得多。三者都指向"接口/上下文/数据构造"这个层面，而不是"换个更大的模型"。
 
-- NavRSI 说：让 LLM 自己优化会顾此失彼，得用外部结构（帕累托前沿 + 经验库）接管选择。
-- ToolDerive 说：让 LLM 自己选检索目标会跑偏（80.1% 越界），得用执行依赖接管选择。
-- Mirabase 说：让每个 Agent 自己攒上下文会漂移，得用带版本的服务端引擎统一接管上下文。
-
-三篇都指向同一个处方：**把关键决策从 LLM 的自由裁量权里拿出来，交给可度量的外部机制**。这是 2026 年 Agent 研究的一个明显趋势转向。
-
-## 同步状态
-
-- ✅ GitHub 完整报告: `_posts/2026-12-18-1634-navrsi.md` / `-toolderive.md` / `-mirabase.md`
-- ✅ 已更新 `tags/agent.md`、`tags/rag.md`、`tags/memory.md`、`tags/mcp.md`、`tags/aisafety.md`
-- ✅ 已更新 `README.md`
-- ✅ 已更新 `seen_projects.json`
-
-## 下次追踪
-
-下一轮 cron 将自动执行。
+另注：GitHub Trending 上 [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)（19.6k stars，自主红队 Agent，LangGraph + MCP + Neo4j）热度很高，因本轮额度已满未单独成篇，留待下一轮。

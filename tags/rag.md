@@ -1,5 +1,7 @@
 # rag
 
+- [RAG 因果建模](./_posts/2026-12-18-1744-rag-causal.md) - regime-dependent SCM 做 RAG 配置反事实寻优，切块 100% 覆盖 (2026-12-18)
+- [Alambic](./_posts/2026-12-18-1744-alambic.md) - CPU 可跑的生物医学重排器，120M 超 12 倍大对手 (2026-12-18)
 - [ToolDerive](./_posts/2026-12-18-1634-toolderive.md) - 执行锚定能力获取（EGCA），工具检索从相关性转向执行依赖 (2026-12-18)
 - [QMMR](./_posts/2026-12-18-1421-qmmr.md) - 量子启发冗余控制的 RAG 重排序，冗余最多降35.9% (2026-12-18)
 - [AgenticRAG-Survey](./../_posts/2026-03-06-1941-agenticrag-survey.md) - Agentic RAG 综述论文 (2026-03-06)

@@ -16,6 +16,10 @@
 
 ## 最近更新
 
+- 2026-12-18: [Self-Induced Livelock](./_posts/2026-12-18-1744-livelock.md) - Agent harness 自诱导活锁，6 个 harness 复现 + 事前预测
+- 2026-12-18: [RAG 因果建模](./_posts/2026-12-18-1744-rag-causal.md) - 用 regime-dependent SCM 做 RAG 配置反事实寻优
+- 2026-12-18: [Alambic](./_posts/2026-12-18-1744-alambic.md) - CPU 可跑的开源生物医学重排器，Apache-2.0
+
 - 2026-12-18: [NavRSI](./_posts/2026-12-18-1634-navrsi.md) - 帕累托前沿导航的多目标 Agent 自我改进，HV 中位提升 23%
 - 2026-12-18: [ToolDerive](./_posts/2026-12-18-1634-toolderive.md) - 执行依赖驱动的主动工具发现（EGCA），PlanBench-XL 70.7%
 - 2026-12-18: [Mirabase](./_posts/2026-12-18-1634-mirabase.md) - 开源 Agent 上下文系统，LoCoMo 输入 token 降低 82.4%
