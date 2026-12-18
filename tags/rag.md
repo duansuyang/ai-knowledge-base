@@ -1,3 +1,4 @@
+- [Cirrus-Search-35B](./_posts/2026-12-19-0105-cirrus-search.md) - 6.45 亿文档本地搜索环境 + 策略引导自造题，BrowseComp 85.6% (2026-12-19)
 # rag
 
 

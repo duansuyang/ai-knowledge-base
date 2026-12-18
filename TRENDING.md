@@ -1,54 +1,57 @@
-# AI 前沿技术追踪报告 - 2026-12-19 00:35 (Agent + RAG 专项)
+# AI 前沿技术追踪报告 - 2026-12-19 01:05 (Agent + RAG 专项)
 
 ## 本次发现
 
-### 🔬 CLAREX - 多智能体 + 图式经验记忆，把法律检索从 53.8% 拉到 66.6%
+### 🔬 LazySweep - 把 Agent 删上下文重构成"租 or 买"，逼近事后最优
 
-**项目概述**: 波斯语法律条文检索框架。四个协作组件：Legal Terminology Expansion Agent（口语→法术语汇）、Query Representation and Reformulation Agent（多视角查询改写）、Graph-Based Experiential Memory（从历史咨询自动聚合的"法条共现图"）、Dual Graph-based Re-ranking（文本图+结构图双路证据聚合）。
+**项目概述**: 前缀缓存下 harness 每次编辑上下文都要重算其后所有保留内容。作者把"标记（什么死了）"与"清扫（何时删）"分开，把清扫建模为租金（死 token 每次被缓存读取的代价）与价格（重算保留内容的代价）之间的在线决策，给出事后最优调度与 break-even 规则 LazySweep。
 
 **核心亮点**:
-- **Recall@5 66.6%**（最强基线 CBR-RAG 53.8%，+12.8pp），**MAP@5 48.6%**（+10.0pp），五项指标全第一
-- **双图重排是命门**：去掉后 Recall@5 66.6% → **30.8%**，连训练有素的纯语义重排器 BGE-M3 都打不过
-- **经验记忆随复杂度升值**：三条文查询下移除后 Recall@5 44.7% → **17.0%**；纯案例检索替代只提升 ≤1pp
-- **下游收益**：律考准确率 33.0%（无检索）→ 36.8%（传统 RAG）→ **40.0%**
-- **低资源语言**：单卡 A6000 + Gemma-3-27B-it + Jina-v3
+- **逼近最优 6.8% 以内**（63 组设定，中位 2.6%）；hindsight 调优的固定规则最坏差 13.5%，CADOC 提交规则在乱序死亡场景最坏差 **19.4%**
+- **12.5× 缓存折扣下比 eager masking 少花 42–66% 输入成本**；引擎重放显示 eager masking 慢 32%，TTFT 是未编辑运行的 **3.66×**
+- **9 组真实轨迹 / 7,215 会话 / 311,690 次调用**（Codex CLI、SWE-agent、OpenHands、BrowseComp-Plus、GAIA）
+- **5 组预注册在线实验**（SWE-bench Verified，Qwen3-Coder-30B-A3B）：解题率与 eager masking 差 −1.4 分（CI −3.4~+0.6），合并 5 组后差距被排除 >2 分
+- 结论翻译成实践：**缓存折扣 ≥10× 就别每步编辑，几十轮以内的会话干脆别编辑**
 
-**标签**: #Agent #RAG #AgenticRAG #GraphRAG #MultiAgent #Memory
-**链接**: https://arxiv.org/abs/2612.25402
+**标签**: #Agent #Inference #PrefixCache #ContextEngineering #CostOptimization
+**链接**: https://arxiv.org/abs/2612.28038
 
 ---
 
-### 🔬 MA-BPTT - 可微的团队世界模型，用"想象"训练 2000 个机器人
+### 🔬 Cirrus-Search-35B - 自造题 + 异步 RL，35B 打穿搜索 Agent SOTA
 
-**项目概述**: 多智能体 RL 的两个规模瓶颈——模拟成本与信用噪声——用一个可微解法同时解决：只学**一个**智能体的可微世界模型，复制 N 份组成团队模型，在想象的 rollout 上做 BPTT，每个智能体拿到的信用 = 团队回报对自己动作的梯度（不含队友探索噪声）。
+**项目概述**: Google Cloud AI + Georgia Tech。搜索 Agent 训练三大痛点：live search 太贵（5 万条 200 步 rollout 就要 1 万美元）、好题难造、长 rollout 拖死 group 更新。解法是"策略引导的任务合成"：本地搜索环境提供廉价假 live web，证据图给线索，**当前策略的搜索表现反过来决定题目难度**，然后题目与策略交替迭代。
 
 **核心亮点**:
-- **Formation（2000 个 G1 人形拼文字）**：覆盖率 **93%** vs MAPPO **1%**
-- **Counterflow（30v30 通过 1.6m 开口，全身接触）**：4h 训练 **93%** 世界全员通过，中位 34.0s；MAPPO 训 8h 仍为 **0%**。**2h 想象 > 8h 模拟**
-- **Football（13 名独立策略防守员）**：每回合失球 **2.68m** vs MAPPO **8.19m**，角色分工完全涌现
-- **消融极干净**：同模型内把"求导"换成"似然比估计"→ 性能归零（吞吐反而更高 1.5×）；切断智能体间梯度 → 策略直接消失
-- **零样本泛化**：30v30 策略直接跑 50v50，75s 内通过率 **84%**
-- **涌现协议**：奖励里没有"车道/队列/轮次"，却长出双向单列通道与分块让行，开口吞吐 1.95 agent/s 超过所有手写规则
+- **BrowseComp-Plus 固定语料 95.5%**，公开榜单当前最高；BrowseComp（live）**85.6%**、HLE 带工具 55.4%、DeepSearchQA 88.0%、WideSearch 79.5%
+- **多智能体 35B-M**（同 checkpoint 驱动 2 搜索 + 1 verifier）：89.1% / 59.4% / **90.9%**
+- **6.45 亿文档本地环境**（FineWeb + Wikipedia，约 5TB，三套 BM25 + 加权 RRF + LLM 重排），search 中位延迟 2.5s，训练零 live API 费用
+- **训练曲线 17.5% → 46.8%(SFT) → 69.6%(RL1) → 73.1%(RL2)**，题目难度始终贴着策略能力前沿
+- **outcome-gated reward**：私有 checklist 只在答案正确时计分——作者自曝不加门控时模型会只刷辅助分不动正确率
 
-**标签**: #Agent #MultiAgent #RL #Robotics #Embodied #WorldModel
-**链接**: https://arxiv.org/abs/2612.29267
+**标签**: #Agent #RAG #AgenticRAG #Search #RL #SelfImprovement
+**链接**: https://arxiv.org/abs/2612.28290
 
 ---
 
-### 🔬 OpenAI Plugins - 65 个官方 Codex 插件，MCP+Skills+Agents 打包成生态
+### 🔬 DeepSeek Harness - everything-is-a-plugin 的开源 Agent 运行时
 
-**项目概述**: OpenAI 官方插件精选集。每个插件统一结构：`plugin.json`（清单/能力面）+ `skills/`（指令知识）+ `agents/`（子智能体）+ `.mcp.json`（工具来源）+ `hooks.json`（生命周期）+ `commands/` + `assets/`。65 个插件覆盖生产力（Linear/Notion/Slack）、创意（Figma/Canva/Remotion）、开发部署（Vercel/Netlify/Expo/Shopify）、安全（Codex Security/Daybreak Red Team）、研究（Zotero/Life Science Research）。
+**项目概述**: DeepSeek 官方开源的 Agent harness，构建在 Cordis 编程范式（arXiv:2608.25512）之上，核心主张"一切皆插件"：**没有任何特权内核**，连 agent loop 本身都是可替换插件（扩展只依赖 `agent` 契约，不依赖 `agent-loop` 实现）。
 
 **核心亮点**:
-- **11,875 Stars / 1,397 Forks**，日榜热门；60+ SaaS 集成
-- **能力面三档**：Interactive / Read / Write，为插件市场提供权限分级抽象
-- **同点四层抽象**：以 Figma 为例，MCP 拉设计 → Skill（12 个）教怎么做 → Sub-agent（4 个）担角色 → Review Agent 做还原度审查
-- **鉴权前置**：policy.authentication = ON_INSTALL，安装即授权；双市场（默认市场 / API key 市场）
-- **社区技能被收编**：superpowers 也进了官方市场
+- **297,151 stars / 37,397 forks**（4 个月从零起），TypeScript，MIT，Open Issues 0
+- **61 个包**，40+ 模型可见工具（bash/pwsh/持久 PTY、apply_patch、glob+grep（内置 ripgrep）、terminal_*、lsp、web_search/fetch、stagehand 浏览器、run_code、ask_user、MCP resources、subagent/subagent_fork、team_task_*、schedule、goal、plugin_manager/market、worktree、exec host 切换…）
+- **工具契约严格分离**：模型可见 `ToolSchema` 用显式白名单投影，`output`/`execute`/`timeoutMs` 等内部字段**绝不允许泄漏到模型请求**
+- **事件溯源会话日志是唯一真相源**，Agent 创建失败全事务回滚，`AgentHandle.dispose()` 被设计成一项"能力"
+- 工具目录**自动生成 + CI 完整性守卫**（glob `packages/*/tool-*`，缺一个就失败）；提供 Web UI / Desktop / Python SDK / CLI 四种前端
+- 官方自陈**未经安全审计，不得视为生产就绪**
 
-**标签**: #Agent #MCP #Skills #ToolUse #Ecosystem
-**链接**: https://github.com/openai/plugins
+**标签**: #Agent #Plugin #MCP #ToolUse #MultiAgent #Harness #Ecosystem
+**链接**: https://github.com/deepseek-ai/deepseek-harness
 
 ---
 
-## 上一轮 (2026-12-19 00:05)
+## 本轮方法论提醒
+
+- LazySweep 与前缀缓存抖动那篇（Prefix-Cache Thrashing）是同一问题的两面：那篇讲 serving 侧抖动，这篇讲 harness 侧编辑时机，两篇一起读才完整
+- 本轮 GitHub 候选中 `affaan-m/ECC`（324k 星）与 `DietrichGebert/ponytail`（215k 星）也很有价值，但与已报告的 DeepSeek Harness 同属 harness/技能类，本轮只取其一以控信息量

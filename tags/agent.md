@@ -1,3 +1,6 @@
+- [LazySweep](./_posts/2026-12-19-0105-lazysweep.md) - 上下文删除重构成租-or-买，逼近事后最优 6.8% 以内，输入成本省 42-66% (2026-12-19)
+- [DeepSeek Harness](./_posts/2026-12-19-0105-deepseek-harness.md) - everything-is-a-plugin 的开源 Agent 运行时，29.7k 星 + 61 个包 (2026-12-19)
+- [Cirrus-Search-35B](./_posts/2026-12-19-0105-cirrus-search.md) - 自造题 + 异步 RL 训出的 35B 搜索 Agent，BrowseComp 85.6% (2026-12-19)
 ---
 - [FrontierCutBench](./_posts/2026-12-18-2305-frontiercutbench.md) - 视频剪辑 Agent 端到端基准，13 系统无一过 60/100 (2026-12-18)
 - [VAM](./_posts/2026-12-18-2305-vam.md) - 记忆价值=下游边际贡献，零额外生成，ALFWorld 迁移 95.3% (2026-12-18)

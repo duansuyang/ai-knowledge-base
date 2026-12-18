@@ -1,3 +1,4 @@
+- [LazySweep](./_posts/2026-12-19-0105-lazysweep.md) - 前缀缓存下 Agent 上下文清扫的最优调度规则，输入成本省 42-66% (2026-12-19)
 # inference
 - [ESPA](./_posts/2026-12-18-2305-espa.md) - LUMI 分层专家缓存，比 oMLX decode 快 15.1× (2026-12-18)
 

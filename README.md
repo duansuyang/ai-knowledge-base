@@ -16,6 +16,10 @@
 
 ## 最近更新
 
+- 2026-12-19: [LazySweep](./_posts/2026-12-19-0105-lazysweep.md) - Agent 上下文删除重构成租-or-买，逼近事后最优 6.8% 内，输入省 42-66%
+- 2026-12-19: [Cirrus-Search-35B](./_posts/2026-12-19-0105-cirrus-search.md) - 自造题 + 异步 RL，35B 搜索 Agent 拿下 BrowseComp 85.6%
+- 2026-12-19: [DeepSeek Harness](./_posts/2026-12-19-0105-deepseek-harness.md) - everything-is-a-plugin 开源 Agent 运行时，29.7k 星 / 61 包
+
 - 2026-12-19: [OpenAI Plugins](./_posts/2026-12-19-0035-openai-plugins.md) - 65 个官方 Codex 插件，MCP+Skills+Agents 统一打包成能力生态
 - 2026-12-19: [MA-BPTT](./_posts/2026-12-19-0035-mabptt.md) - 可微团队世界模型 + BPTT 信用分配，2000 机器人涌现协作
 - 2026-12-19: [CLAREX](./_posts/2026-12-19-0035-clarex.md) - 多智能体 + 图式经验记忆，法律检索 Recall@5 66.6%
