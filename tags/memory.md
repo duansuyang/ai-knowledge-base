@@ -1,4 +1,8 @@
 # Memory
+- [CompassRAG](./_posts/2026-12-18-2128-compassrag.md) - 动态证据图作为跨轮显式工作记忆 (2026-12-18)
+
+- [EvoGraph](./_posts/2026-12-18-2128-evograph.md) - 技能演化历史图，防止知识退化与跨仓库污染 (2026-12-18)
+
 
 - [MemDirector](./_posts/2026-12-18-1916-memdirector.md) - 记忆策略路由 + Faceted Memory Units，MemoryAgentBench 0.450 (+17.5pp) (2026-12-18)
 

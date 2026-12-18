@@ -1,60 +1,53 @@
-# AI 前沿技术追踪报告 - 2026-12-18 20:18 (Agent + RAG 专项)
+# AI 前沿技术追踪报告 - 2026-12-18 21:28 (Agent + RAG 专项)
 
 ## 本次发现
 
-### 🔬 daVinci-Searcher - 2000 条轨迹撬动深度研究型 Agent
+### 🔬 EvoGraph - 技能也要有演化历史和作用域
 
-**项目概述**: GAIR-NLP 提出 daVinci-Searcher：仅用 2000 条精选轨迹做纯 SFT（无 RL），把 Qwen3.5-35B-A3B 底座训成有竞争力的深度研究 Agent。
+**项目概述**: 浙江大学 + 蚂蚁集团（ICLR 2027 接收）提出 EvoGraph，用「演化历史图（EHG）」管理 Coding Agent 的技能库 —— 记住技能怎么一步步改过、也记住技能属于哪个仓库，从而避免知识退化与跨仓库污染。
 
 **核心亮点**:
-- **BrowseComp 66.4% / BrowseComp-zh 60.8%，六项研究基准宏平均 62.8%**，超过同底座用规模大得多的 S1-DR、Red-Searcher 数据集微调的结果
-- Wikidata 合成管线：构造**可验证的多实体问题**，用**实体混淆 + 跨实体约束**控制难度，迫使模型持续搜索
-- **loop-aware 轨迹过滤**：发现教师轨迹存在"原地打转"（反复重访同一假设），用**单轮推理长度上限**作代理指标筛除 —— **不需要教师答案正确也能提升性能**
-- **数据规模甜点在 2000 条**：4B/35B 两个尺度上继续放量均无一致增益 → 瓶颈是轨迹行为质量而非数据量
-- 全套开源：代码（Apache-2.0）+ 权重（LibraTree/davinciSearcher-35B）+ 轨迹数据集（2K），SGLang + SandboxFusion + Serper + BrowseComp-Plus 一条龙可端到端复现
+- **SWE-bench Verified/Pro 上 2 benchmark × 4 底座共 8 个设置全部第一**：Verified +2.71%~13.74%，Pro +8.42%~31.21%，相对最强基线平均 **+6.90%~14.04%**
+- **反直觉发现**：知识累积式自进化方法（ReasoningBank / MemGovern）在 16 组对比中有 **11 组跑不过通用 Coding Agent** —— 盲目积累经验可能还不如不积累
+- **Evolution History Graph**：保留技能历史版本 + revision / derivation / consolidation 三类关系，能识别"每次都合理、累加却把通用技能窄化成一个 API"这种单步看不出的退化
+- **仓库作用域约束**：检索时禁止跨仓库错误复用，更新时禁止用某仓库经验改写通用技能
+- 消融显示去掉整个 EHG 损失最大（-7.30% / -10.73%）；墙钟时间与 Claude Code 相当，8 组中 6 组更快；评测按 base commit 时间排序防泄漏
 
-**标签**: #Agent #RAG #DeepResearch #Search #SFT
-**链接**: https://arxiv.org/abs/2612.29038
+**标签**: #Agent #SelfOptimization #CodingAgent #Memory #ICLR2027
+**链接**: https://arxiv.org/abs/2612.28888
 
 ---
 
-### 🔬 Prefix-Cache Thrashing - 多轮 Agent 服务下的 KV 缓存崩溃真相
+### 🔬 SWELSP - 把 LSP 符号索引塞进 bash 输出
 
-**项目概述**: Iowa State 的系统论文揭示：多轮 Agent 每回合重发增长前缀，突发流量超过 KV 池工作集预算时会形成自我维持的"前缀缓存抖动"，把会话延迟放大 20-35 倍。
+**项目概述**: 清华大学 + 华东师范大学（ICLR 2027 接收）提出 SWELSP，在 grep / traceback 输出上直接标注符号 ID，Agent 用 ID 一步取回定义与引用，API 成本直降 10-30%。
 
 **核心亮点**:
-- 1 分钟 200 会话突发即触发：**30/30 次 7B/8B 运行、8/8 次 48GB A40 出现持续抖动**；摊平到 10/30 分钟仍崩塌；4 卡 TP4 32B 8/8 丢失命中
-- 代价：会话中位延迟 **×20.8–35.4**，未缓存 prefill token **×9.5–25.9**
-- **理论结论：稳定性阈值 = all-miss 容量，与 hit 成本无关**；低于阈值 follow-up 命中，高于阈值命中归零、队列线性增长
-- 精确标定 SGLang 恢复边界 = **1.0055× all-miss 速率**（CI [0.9709, 1.0371]），与深队列测得 1.019 吻合
-- 三种准入控制：**池大小非暂停上限 n\***（任意负载率消除崩溃）、中途过载暂停上限（跨 A100/A40/TP4 全部恢复命中）、按时限 goodput 更高的丢弃/停放
-- 4 副本集群：负载感知逃逸路由把 400 会话**级联放大到全部 4 副本**（延迟 ×13.7），改为每副本 n\* 门控则集群级保命中
-- 附离散事件模拟器（对齐 SGLang/vLLM LRU 叶子驱逐）、负载生成器、准入控制器与图表复现脚本
+- **API 成本降 10.1%~21.3%（SWE-bench Multilingual）与 19.8%~29.6%（SWE-QA）**，任务性能不降反微升
+- **唯一降本的配置**：SWE-Pruner 与 LocAgent 在 SWE-QA 上成本反而上升 29.2% 与 **132.3%** —— 检索更准但 Agent 行为没变就是纯亏
+- **不新增工作流，而是改造既有 bash 输出**：正对"工具给了但 Agent 不用"这个落地问题（对比 Serena）
+- **零额外模型、零语言专用管线**：用通用 LSP，LocAgent/RepoGraph 基本只支持 Python
+- 交互轮数 78.7 → **59.3**（V4-Flash）；在 openhands 中对 Serena、AiderMap 取得最低 Cost/Resolved
+- 反例警示：token 节省不必以少检索为代价（GPT-5.5 上轮数反增但 Judge 分与成本双改善）
 
-**标签**: #Agent #Inference #KVCache #Serving
-**链接**: https://arxiv.org/abs/2612.29390
+**标签**: #Agent #CodingAgent #Efficiency #TokenOptimization #ICLR2027
+**链接**: https://arxiv.org/abs/2612.29124
 
 ---
 
-### 🔬 Headroom - Agent 上下文压缩层（工具输出 / 日志 / RAG chunk）
+### 🔬 CompassRAG - 动态证据图驱动的多轮 GraphRAG
 
-**项目概述**: ⭐82k Star、Trendshift 当日第一的开源项目：在 Agent 读到的一切内容进入 LLM 之前做压缩，实测四个真实 MCP 场景省 21%–57% 输入 token。
+**项目概述**: 中科院计算所 AI 安全实验室 + 美团提出 CompassRAG，把答案相关事实存成带来源的三元组（DEG），既做跨轮工作记忆又驱动下一轮检索。
 
 **核心亮点**:
-- **SRE 故障排查 -57%、代码库探索 -42%、GitHub issue 分诊 -30%、代码搜索（100 条结果）-21%**；重复 JSON 数组/日志行场景 >90%；散文几乎无收益
-- 压缩开销 **p50 0.21ms**（10K token JSON）、1.4ms（100K token），**全本机运行，数据不出机器**
-- 四段流水线：**CacheAligner**（标记会破坏 KV 前缀缓存的易变内容，且**从不改写 prompt**）→ **ContentRouter**（按类型分派）→ **SmartCrusher / CodeCompressor(AST) / Kompress-v2-base(HF)** → **CCR 可逆存储**
-- 接入成本极低：Python/TS 库、`headroom proxy` 零改动代理、**`headroom wrap` 一键包装 20+ 种 Agent（含 Claude Code/Codex/Cursor/OpenClaw）**、MCP server 暴露 compress/retrieve/stats
-- 准确率诚实：**19%–32% 压缩下 SQuAD v2 与 BFCL 均 97%，GSM8K 零变化**；项目方主动声明 N=100 时 TruthfulQA 的 +0.03 落在置信区间内、输出侧节省为带 CI 的估计值
-- 额外能力：跨 Agent 共享去重记忆库、`headroom learn` 从历史会话**推断**用户啰嗦容忍度、输出 token 削减
+- **平均超最强基线 +3.17 EM / +2.97 F1**；MuSiQue EM 46.3（对比 HippoRAG 2 的 37.2）
+- **Heavy 折叠删除全部原始段落文本后性能几乎不掉**（60.77 vs 60.60 EM）→ 结构化记忆确实能替代原始上下文
+- **DEG-Frontier 重排**：按候选段落能否扩展最新证据实体的覆盖率加权，让检索沿证据链往外走
+- **Query-Aware 图检索**：用当前 query 条件化关系边权，区别于只把关系当连通性的传统 GraphRAG
+- **反直觉发现**：多轮交互本身不保证提升 GraphRAG —— HippoRAG 2 / MemGraphRAG 套多轮后 2Wiki 涨、HotpotQA 跌
+- 预算受控检索：多轮 vs 单轮 R@10 +2.25%~+4.98%、CR@10 +6.33%~+11.56%
 
-**标签**: #Agent #RAG #MCP #ContextEngineering #TokenOptimization
-**链接**: https://github.com/headroomlabs-ai/headroom
+**标签**: #RAG #GraphRAG #AgenticRAG #Memory #MultiHopQA
+**链接**: https://arxiv.org/abs/2612.14996
 
 ---
-
-## 本轮观察
-
-1. **Agent 后训练的主战场在"轨迹质量"而不是"数据规模"**：daVinci-Searcher 用 2000 条干净轨迹超过大规模数据集，另一侧 Cirrus-Search（arXiv 2612.28290）则用策略引导的合成 + 异步 RL 把 BrowseComp 推到 85.6%，两条路线指向同一个判断——数据来源的"可验证性"比数量重要。
-2. **Agent 基础设施开始被当作稳定性系统研究**：prefix-cache 抖动的证明性工作说明，多轮 Agent 的服务形态已经和传统请求-响应 LLM 完全不同，容量模型必须重写。
-3. **上下文压缩正在成为独立品类**：Headroom ⭐82k 说明市场痛点真实存在——RAG chunk 与工具输出的冗余比想象中大得多。

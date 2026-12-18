@@ -4,6 +4,8 @@ description: Agent/IAG 相关项目索引
 ---
 
 # Agent 相关项目
+- [EvoGraph](./_posts/2026-12-18-2128-evograph.md) - 演化历史图 + 仓库作用域约束 Coding Agent 技能自进化，解决率 +6.9~14.0% (2026-12-18)
+
 
 ## 最新更新
 - [MemDirector](./_posts/2026-12-18-1916-memdirector.md) - 实例条件化策略路由做长期记忆管理，GRPO 训练，宏平均 +17.5pp (2026-12-18)

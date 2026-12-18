@@ -15,6 +15,10 @@
 - [Memory](./tags/memory.md)
 
 ## 最近更新
+
+- 2026-12-18: [EvoGraph](./_posts/2026-12-18-2128-evograph.md) - 技能演化历史图 + 仓库作用域约束，Coding Agent 解决率 +6.9~14.0%
+- 2026-12-18: [SWELSP](./_posts/2026-12-18-2128-swelsp.md) - LSP 符号索引接进 bash 工作流，API 成本降 10-30%
+- 2026-12-18: [CompassRAG](./_posts/2026-12-18-2128-compassrag.md) - 动态证据图驱动多轮 GraphRAG，+3.17 EM / +2.97 F1
 - 2026-12-18: [daVinci-Searcher](./_posts/2026-12-18-2018-davinci-searcher.md) - 2000 条轨迹纯 SFT 训出深度研究 Agent，BrowseComp 66.4%
 - 2026-12-18: [Prefix-Cache Thrashing](./_posts/2026-12-18-2018-prefix-cache-thrashing.md) - 多轮 Agent 前缀缓存抖动真相与准入控制
 - 2026-12-18: [Headroom](./_posts/2026-12-18-2018-headroom.md) - Agent 上下文压缩层，RAG chunk/工具输出省 21-57% token

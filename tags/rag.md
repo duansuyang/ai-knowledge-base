@@ -1,4 +1,6 @@
 # rag
+- [CompassRAG](./_posts/2026-12-18-2128-compassrag.md) - 动态证据图 DEG 驱动多轮 GraphRAG，Heavy 折叠可丢全部原文仍保精度 (2026-12-18)
+
 
 - [Headroom](./_posts/2026-12-18-2018-headroom.md) - RAG chunk 进入 prompt 前压缩，QA/工具调用准确率无下降 (2026-12-18)
 
