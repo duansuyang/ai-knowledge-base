@@ -1814,6 +1814,42 @@
         "AISafety",
         "Compliance"
       ]
+    },
+    {
+      "name": "MORL: Multi-Orchestration Reinforcement Learning",
+      "url": "https://arxiv.org/abs/2612.24687",
+      "reported_at": "2026-12-19T02:05:00",
+      "tags": [
+        "Agent",
+        "AgenticRL",
+        "RL",
+        "MultiAgent",
+        "ToolUse",
+        "Search"
+      ]
+    },
+    {
+      "name": "More Agents, More Echo (Back-Channel)",
+      "url": "https://arxiv.org/abs/2612.24280",
+      "reported_at": "2026-12-19T02:05:00",
+      "tags": [
+        "Agent",
+        "MultiAgent",
+        "RAG",
+        "Communication"
+      ]
+    },
+    {
+      "name": "Zevo: Autonomous Model Development for Self-Improvement",
+      "url": "https://arxiv.org/abs/2612.22933",
+      "reported_at": "2026-12-19T02:05:00",
+      "tags": [
+        "Agent",
+        "MultiAgent",
+        "SelfOptimization",
+        "LLM",
+        "AgenticRL"
+      ]
     }
   ]
 }

@@ -1,5 +1,6 @@
 - [Cirrus-Search-35B](./_posts/2026-12-19-0105-cirrus-search.md) - 6.45 亿文档本地搜索环境 + 策略引导自造题，BrowseComp 85.6% (2026-12-19)
 # rag
+- [More Agents More Echo](./_posts/2026-12-19-0205-agentecho.md) - 回声陷阱让检索型多 Agent 加人反而变差，背信道修复 (2026-12-19)
 - [Verifiable GraphRAG](./_posts/2026-12-19-0135-graphrag-vir.md) - Candor 策略层 + Merkle 签名收据，13/13 抗伪造检测，拒答率 +38.8% (2026-12-19)
 
 

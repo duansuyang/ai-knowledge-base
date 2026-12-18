@@ -16,6 +16,10 @@
 
 ## 最近更新
 
+- 2026-12-19: [MORL](./_posts/2026-12-19-0205-morl.md) - 多编排 GRPO 联合训练 Agent，D-UCB 自演化编排课程，OOD 多跳 +7.8 EM
+- 2026-12-19: [More Agents More Echo](./_posts/2026-12-19-0205-agentecho.md) - 回声陷阱根因诊断，8 字节背信道让多 Agent 准确率 30%→94%
+- 2026-12-19: [Zevo](./_posts/2026-12-19-0205-zevo.md) - 多 Agent 自主模型研发，14 跑赢人类 SFT 参考 +4.57pp，四级自主性框架
+
 - 2026-12-19: [AnchorOpt](./_posts/2026-12-19-0135-anchoropt.md) - 边界条件化局部控制器优化 Agent harness，BFCL Gemma +20.3pp
 - 2026-12-19: [The Name Is Not the Tool](./_posts/2026-12-19-0135-mcp-stale-authority.md) - MCP 陈旧授权实测，21,902 次真实变更 28.8% 授权已失效
 - 2026-12-19: [Verifiable GraphRAG](./_posts/2026-12-19-0135-graphrag-vir.md) - Merkle 签名收据让 RAG 回答第三方可验证，13/13 抗伪造

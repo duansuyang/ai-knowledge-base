@@ -1,4 +1,5 @@
 # llm
+- [Zevo](./_posts/2026-12-19-0205-zevo.md) - 自主模型研发四级自主性框架 ZevoBench，32B 指令微调打平人类 SFT (2026-12-19)
 
 - [GeoPres](./../_posts/2026-12-18-1811-geopres.md) - 保距线性投影做 embedding 后处理降维，显著优于 PCA/随机投影 (2026-12-18)
 

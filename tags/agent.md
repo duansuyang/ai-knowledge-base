@@ -11,6 +11,9 @@ description: Agent/IAG 相关项目索引
 ---
 
 # Agent 相关项目
+- [MORL](./_posts/2026-12-19-0205-morl.md) - 多编排 GRPO 联合训练 Agent，OOD 多跳 +7.8 EM，8 字节背信道式编排课程 (2026-12-19)
+- [More Agents More Echo](./_posts/2026-12-19-0205-agentecho.md) - 隐藏档案陷阱根因=回声，背信道让多 Agent 准确率 30%→94% (2026-12-19)
+- [Zevo](./_posts/2026-12-19-0205-zevo.md) - 多 Agent 自主模型研发，14 跑 3224 GPU-h 赢人类 SFT 参考 +4.57pp (2026-12-19)
 - [AnchorOpt](./_posts/2026-12-19-0135-anchoropt.md) - 边界条件化局部控制器优化 Agent harness，BFCL Gemma +20.3pp，冻结组合跨宿主迁移 +19.0pp (2026-12-19)
 
 
