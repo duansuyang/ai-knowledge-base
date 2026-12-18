@@ -16,6 +16,10 @@
 
 ## 最近更新
 
+- 2026-12-18: [FrontierCutBench](./_posts/2026-12-18-2305-frontiercutbench.md) - 专业视频剪辑 Agent 端到端基准，13 系统无一过 60/100
+- 2026-12-18: [VAM](./_posts/2026-12-18-2305-vam.md) - 记忆价值从相关性改写为下游边际贡献，零额外生成成本
+- 2026-12-18: [ESPA](./_posts/2026-12-18-2305-espa.md) - 端侧全栈降数据搬运，笔记本跑 1.6T 参数
+
 - 2026-12-18: [SAS vs MAS](./_posts/2026-12-18-2235-sas-vs-mas.md) - 优化后的单 Agent 在新底座全面打平多 Agent，便宜最多 3 倍
 - 2026-12-18: [FOLIA](./_posts/2026-12-18-2235-folia.md) - 无额外 rollout 修复 Agentic RL 早期轮次信用失效
 - 2026-12-18: [SciHelix](./_posts/2026-12-18-2235-scihelix.md) - 角色感知证据路由给科学 Agent 补跨学科输入，+0.88~3.63pp

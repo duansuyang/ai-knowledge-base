@@ -1,55 +1,53 @@
-# AI 前沿技术追踪报告 - 2026-12-18 22:35 (Agent + RAG 专项)
+# AI 前沿技术追踪报告 - 2026-12-18 23:05 (Agent + RAG 专项)
 
 ## 本次发现
 
-### 🔬 What Do Additional Agents Buy? - 单 Agent 也能打赢多 Agent
+### 🔬 ESPA - 端侧 Agent 的全栈"少搬数据"
 
-**项目概述**: 剑桥大学 + Google Cloud AI Research 做了严格受控的对照实验：给单 Agent（SAS）和多 Agent（MAS）同样的优化预算、同一初始 Agent、同一评测 split，结果新底座上 SAS 全面打平甚至反超 MAS。
+**项目概述**: 北大 DAGroup + Monash + UCSB 的 ESPA 指出，端侧跑不动大模型的瓶颈不是算力而是**数据搬运**；把权重铺满 SSD→host→GPU 整条内存层级，再把上下文 KV 复用与检索融合一起做掉，24GB 显卡笔记本跑 **1.6T** 参数、12GB 内存手机跑 **748B**。
 
 **核心亮点**:
-- **Sonnet 5 / Gemini 3.8 Flash 上 SAS 在所有基准打平或胜过 MAS**，最多便宜 **3×**、中位延迟低最多 3×
-- **优化器自己会选 SAS**：允许自由构建时它探索 MAS 候选，但 24 次搜索只有 1 次最终返回 MAS（BBEH），BrowseComp-Plus 上 28 次只有 1 次
-- **MAS 增益随模型能力单调收缩**：4× MAS vs 单 Agent → Qwen3-235B **+15.8** → Sonnet 4.6 +5.4 → Sonnet 5 +1.6 → Gemini 3.8 Flash **−0.3**
-- **反超已发表 SOTA MAS**：SWE-bench Lite SAS **66.2%** vs HyperAgent 60.0%（成本 $0.87 vs $1.29）；WideSearch Row F1 49.5 vs A-MapReduce 43.9，成本 1/3
-- **单上下文检验**：把 MAS 角色串行塞进一个上下文，除 BrowseComp-Plus 外打平或超过原 MAS；对齐计算预算后差距也消失
-- **并行仍是真收益**：MAS p90 延迟为 SAS 的 0.68–0.88×
+- **LUMI 分层专家缓存**：比特级精确（无损）推理，比之前本地系统能跑的最大模型大 **2.1×**（笔记本）/ **16×**（手机）
+- **同硬件配对对比**：MacBook Pro 上 748B 原生 FP8 超出 128GiB 统一内存时，decode 比 oMLX 快 **15.1×**、prefill **9.7×**；iPhone 比 LES decode +26%
+- **Log-Structured Context**：只摘要最旧 0.4B、最近 0.6B 逐字保留并**迁移 KV state**，续问 TTFT 从 ~3s 降到 **0.05–0.08s**，输出完全一致；288K token 输入折成 1.66K prefill 仍答对
+- **FusedSearch**：4 次工具调用压成 **1 次**，返回文本 **6.3×** 更少（18,779→3,087 字符），墙钟 12.4s→6.8s 且有 9.8s 硬上界
+- **安全内建**：出站网络动作逐条需用户授权、凭证带外、来源类型化上下文
 
-**标签**: #Agent #MultiAgent #AgentEvaluation #TestTimeCompute #CostEfficiency
-**链接**: https://arxiv.org/abs/2612.28759
+**标签**: #Agent #Inference #OnDevice #MoE #AgentHarness #Privacy
+**链接**: https://arxiv.org/abs/2612.29160
 
 ---
 
-### 🔬 FOLIA - Agentic RL 的早期轮次信用失效修复
+### 🔬 VAM - 把"记忆的价值"从相关性改写成边际贡献
 
-**项目概述**: 达特茅斯学院 + Amazon 提出 FOLIA，用「反事实局部影响 + 终局后见」两路信号融合做 rollout-free 的轮次信用重分配，解决长程 Agentic RL 里早期关键动作拿不到学习信号的问题。
+**项目概述**: 三星研究院（Samsung Research America）提出 VAM：不再用 BM25/embedding 衡量记忆"像不像"，而是把记忆价值定义成它**对下游任务成功的边际贡献**，用已记录轨迹做处理组-对照组均值差直接 Top-K 选择，**零训练、零额外生成、零逐候选 rollout**。
 
 **核心亮点**:
-- **理论刻画 early-turn credit failure**：MC 估计早期误差被采样噪声主导，可靠估计所需 rollout 随 horizon 指数增长；IGPO 首轮误差 0.49 vs 末轮 0.33
-- **零额外 rollout**：只从已采样轨迹榨信息——反事实消融环境响应测下一步偏移，终局后见定方向，置信门融合后重分配 advantage
-- **多跳 QA 平均 F1 一致提升**：3B 上 GRPO 0.429→0.453、IGPO 0.435→0.457、GiGPO 0.442→0.456；7B 上 GiGPO 0.518→0.527
-- **WebShop 成功率大幅提升**：3B GiGPO 0.573→**0.648**，7B GiGPO 0.701→**0.721**
-- **开销极低**：每步训练时间仅 +3.5%~5.2%，峰值显存 +0.3~0.6 GB
-- **训练动力学发现**：基础方法约 100 步进入平台期后不再提升，FOLIA 在平台期之后仍持续爬升
+- **成本几乎为零**：HotpotQA 上选择阶段 token 占比 **0%**（LLM Selector 75.6%、Reflection 92.9%），Joint F1 0.485 与 LLM Selector 0.497 只差 1.2%
+- **"缺席信息"也有价值**：相比只用出现侧均值的 PMR，HotpotQA +0.070 F1、ALFWorld +4.0pp、ToolBench +7.0pp
+- **跨任务迁移**：仅用训练轨迹估值，在 183 个 held-out ALFWorld 游戏 **95.3%**（No Memory 43.5%、PMR 65.6%、Reflection 94.9%），且 token 最少
+- **VRA 可靠性评估**：Fisher 精确检验给出证据支持度；102 例"高估值低支持"分歧中 **101 例**只出现 1–2 次且全为成功——**低支持 ≠ 低效用，硬过滤反而掉分**
+- **选择质量**：HotpotQA Exact@2 **66.0%**、最优对率 **84.0%**，优于全部 LLM 系基线
+- **受控干预验证**：高分非终局记忆带来 **+33.3pp**，低分记忆 −1.1pp（30 游戏 / 6,000 次配对执行）
+- 诚实披露失效模式：终局动作记忆打分最高（0.859）但增益最小（+8.1pp）
 
-**标签**: #Agent #RL #AgenticRL #CreditAssignment #LongHorizon
-**链接**: https://arxiv.org/abs/2612.28717
+**标签**: #Agent #Memory #RAG #AgenticRAG #Retrieval #CostEfficiency
+**链接**: https://arxiv.org/abs/2612.29081
 
 ---
 
-### 🔬 SciHelix - 角色感知的证据路由
+### 🔬 FrontierCutBench - 专业视频剪辑 Agent 端到端基准
 
-**项目概述**: 浙江科技大学 + Pryos 智能科技提出 SciHelix，用「资源A的输出 ↔ 资源B的输入」的角色匹配，找出能补上科学 Agent 计划缺口的跨学科工具（如 GIS 算降雨面积）。
+**项目概述**: 清华+北大+上交+浙大+南科大+港中文+UIUC+NTU+Einsia.AI 的 FrontierCutBench 用 **225 个真实任务 / 9 大类 / 3 层确定性**测 Agent 能否闭环完成专业视频后期，结果 **13 个参评系统无一过 60/100**。
 
 **核心亮点**:
-- **5 个基准、21,840 次配对运行**，准确率提升 **+0.88~3.63 pp**；50 个 selector×基准组合中 **43 个**提升
-- **净收益 +392 个正确答案**（511 次修复 − 119 次退化），511 次修复中 **391 次**涉及异质证据
-- **保留率 ≥96.3%**，**59.3% 的运行不多花一个 token**（总 token 上升 46.4%）
-- **"该不该加"比"加哪个"更省**：Sufficiency 头拦下 481 次潜在尝试中的 152 次，省 14.2% token 仍保留 21/25 的修复；Always Try 反而多花 11.0% token
-- **结构映射理论表示资源角色**：ρ(k) = (x_k, I_k, O_k, h_k)，输入/输出角色 + 来源/领域/知识类型标签
-- **自监督信号**：同一 solver 的配对试验当标签，无需人工标注；扩展失败可回退原答案
-- MedCalc 上把字符上限恢复到原始 4,200，仍 +2.96 pp
+- **头部断层**：Manus 2.0 **56.82** 第一，GPT-6.3-astra 56.79、Gemini 4 Neon 55.87 紧随；领先第二梯队（46.92–48.41）**7.5 分**
+- **三种强项画像**：Manus 2.0 创意叙事（L2 65.26 / L3 56.48，9 类中 5 类第一）；GPT-6.3-astra 精确程序化（L1 51.94 第一、P03 修复 73.47 领先 11.89、P04 动作复刻 94.61）；Gemini 4 Neon 跨层均衡（6 类第二，但固定预算下 **12 次超时**）
+- **L1 是硬瓶颈**：纯程序化判分（不用任何 VLM），跨系统均值 P01 23.50 / P02 35.49 / P03 34.96；P01 峰值仅 37.51——事件召回中位 0.884 尚可，掉分在相位完整性 0.679 与焦点精度 0.555
+- **判分协议可审计**：L1 无 VLM、L2 参考+缺陷扣分、L3 证据锚定 rubric；裁判盲化 + 自偏好自查（Gemini 在无裁判的 L1 也排第二）
+- **花钱≠剪得好**：成本-质量帕累托显示更高支出不保证更优编辑质量；任务内标准差 15.09–28.00，区分度良好
 
-**标签**: #RAG #AgenticRAG #Retrieval #Agent #ToolUse
-**链接**: https://arxiv.org/abs/2612.24405
+**标签**: #Agent #AgentEvaluation #Benchmark #Multimodal #ToolUse
+**链接**: https://arxiv.org/abs/2612.29424
 
 ---

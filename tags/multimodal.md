@@ -1,4 +1,6 @@
 # multimodal
+- [FrontierCutBench](./_posts/2026-12-18-2305-frontiercutbench.md) - 多模态长程 Agent 视频剪辑评测，L1/L2/L3 三层 (2026-12-18)
+
 
 相关文章列表...
 

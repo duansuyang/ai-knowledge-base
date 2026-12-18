@@ -1,4 +1,8 @@
 ---
+- [FrontierCutBench](./_posts/2026-12-18-2305-frontiercutbench.md) - 视频剪辑 Agent 端到端基准，13 系统无一过 60/100 (2026-12-18)
+- [VAM](./_posts/2026-12-18-2305-vam.md) - 记忆价值=下游边际贡献，零额外生成，ALFWorld 迁移 95.3% (2026-12-18)
+- [ESPA](./_posts/2026-12-18-2305-espa.md) - 端侧全栈降数据搬运，笔记本跑 1.6T、手机跑 748B (2026-12-18)
+
 title: Agent
 description: Agent/IAG 相关项目索引
 ---
