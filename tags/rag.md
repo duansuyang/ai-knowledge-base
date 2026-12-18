@@ -1,5 +1,7 @@
 - [Cirrus-Search-35B](./_posts/2026-12-19-0105-cirrus-search.md) - 6.45 亿文档本地搜索环境 + 策略引导自造题，BrowseComp 85.6% (2026-12-19)
 # rag
+- [Verifiable GraphRAG](./_posts/2026-12-19-0135-graphrag-vir.md) - Candor 策略层 + Merkle 签名收据，13/13 抗伪造检测，拒答率 +38.8% (2026-12-19)
+
 
 
 - [CLAREX](./_posts/2026-12-19-0035-clarex.md) - 双图重排 + 图式经验记忆，Recall@5 53.8%→66.6%，律考 33.0%→40.0% (2026-12-19)

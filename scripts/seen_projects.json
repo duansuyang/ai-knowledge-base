@@ -1781,6 +1781,39 @@
         "GEPA",
         "DSPy"
       ]
+    },
+    {
+      "name": "AnchorOpt",
+      "url": "https://arxiv.org/abs/2612.25069",
+      "reported_at": "2026-12-19T01:35:00",
+      "tags": [
+        "Agent",
+        "SelfOptimization",
+        "Harness",
+        "ToolUse"
+      ]
+    },
+    {
+      "name": "The Name Is Not the Tool",
+      "url": "https://arxiv.org/abs/2612.25397",
+      "reported_at": "2026-12-19T01:35:00",
+      "tags": [
+        "MCP",
+        "AISafety",
+        "Agent",
+        "ToolUse"
+      ]
+    },
+    {
+      "name": "Policy-Gated Verifiable Inference for GraphRAG",
+      "url": "https://arxiv.org/abs/2612.20492",
+      "reported_at": "2026-12-19T01:35:00",
+      "tags": [
+        "RAG",
+        "GraphRAG",
+        "AISafety",
+        "Compliance"
+      ]
     }
   ]
 }

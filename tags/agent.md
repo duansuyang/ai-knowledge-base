@@ -11,6 +11,8 @@ description: Agent/IAG 相关项目索引
 ---
 
 # Agent 相关项目
+- [AnchorOpt](./_posts/2026-12-19-0135-anchoropt.md) - 边界条件化局部控制器优化 Agent harness，BFCL Gemma +20.3pp，冻结组合跨宿主迁移 +19.0pp (2026-12-19)
+
 
 - [OpenAI Plugins](./_posts/2026-12-19-0035-openai-plugins.md) - 65 个官方 Codex 插件，MCP+Skills+Agents 打包成能力生态 (2026-12-19)
 - [MA-BPTT](./_posts/2026-12-19-0035-mabptt.md) - 可微团队世界模型 + BPTT 信用分配，2000 机器人涌现协作 (2026-12-19)

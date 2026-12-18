@@ -1,4 +1,6 @@
 # Memory
+- [AnchorOpt](./_posts/2026-12-19-0135-anchoropt.md) - 记忆写入决策点变成可学习控制器，BFCL Agent Memory 基准 (2026-12-19)
+
 - [VAM](./_posts/2026-12-18-2305-vam.md) - 轨迹接地的记忆估值与 Top-K 选择，零生成成本 (2026-12-18)
 
 - [CompassRAG](./_posts/2026-12-18-2128-compassrag.md) - 动态证据图作为跨轮显式工作记忆 (2026-12-18)

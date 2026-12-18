@@ -1,31 +1,31 @@
-🔬 **AI 前沿追踪 (Agent + RAG) - 2026-12-19 01:05**
+🔬 **AI 前沿追踪 (Agent + RAG) - 2026-12-19 01:35**
 
 ---
 
-### 🔬 LazySweep
+### 🔬 AnchorOpt
 
-Agent 删上下文这件事，被重构成"租金 vs 价格"的在线决策。
+把 Agent harness 优化拆成"有边界的局部控制器"，而不是让 LLM 自由改代码。
 
-🏷️ 标签: #Agent #Inference #PrefixCache #ContextEngineering
-📊 亮点: 首次算出事后最优调度，LazySweep 逼近 **6.8%** 以内（固定规则最坏 13.5%）| 12.5× 折扣下输入省 **42–66%** | 7,215 会话轨迹 + **5 组预注册** SWE-bench 在线实验 | eager masking 慢 32%、TTFT 3.66×
-🔗 https://arxiv.org/abs/2612.28038
-
----
-
-### 🔬 Cirrus-Search-35B
-
-自造题 + 异步 RL，35B 搜索 Agent 站上 SOTA。
-
-🏷️ 标签: #Agent #RAG #AgenticRAG #RL #SelfImprovement
-📊 亮点: BrowseComp-Plus 固定语料 **95.5%**（榜一）| live BrowseComp **85.6%**、HLE 55.4%、DeepSearchQA 88.0% | 6.45 亿文档本地搜索环境，训练零 live API 费 | 曲线 17.5→46.8→**69.6**→**73.1** | 私有 checklist + outcome gating 防刷辅助分
-🔗 https://arxiv.org/abs/2612.28290
+🏷️ 标签: #Agent #SelfOptimization #Harness #ToolUse
+📊 亮点: 控制器 A=(边界 ℓ + 信号 ϕ + 策略 μ)，**边界条件化**先剔非法组合 | BFCL Gemma 4 12B **+20.3pp**、Granite 4.2-8B TEST +9.5pp | τ-bench pass⁴ 从 **0 → 0.350** | 冻结 11 控制器组合跨宿主迁移 Gemma **+19.0pp** | 严格接受准则 Δ̂_train>0 且 Δ̂_dev≥0，Qwen 上 GEPA −7.8pp 时它干脆不改 | 诚实负面：更多干预反而多 **386 次**冗余调用
+🔗 https://arxiv.org/abs/2612.25069
 
 ---
 
-### 🔬 DeepSeek Harness
+### 🔬 The Name Is Not the Tool
 
-DeepSeek 官方开源的 everything-is-a-plugin Agent 运行时。
+MCP 里"名字不是工具"——这是第一次被全量实测。
 
-🏷️ 标签: #Agent #Plugin #MCP #ToolUse #Harness
-📊 亮点: **29.7k 星** / 37.4k fork / 4 个月 | **61 个包**、40+ 模型可见工具 | **无特权内核**，agent loop 本身可替换 | 工具 schema 白名单投影，内部字段绝不泄漏给模型 | 事件溯源会话日志为唯一真相源 | 官方自陈未经安全审计
-🔗 https://github.com/deepseek-ai/deepseek-harness
+🏷️ 标签: #MCP #AISafety #Agent #ToolUse
+📊 亮点: **21,902** 次真实工具变更中 **28.8%** 存在"旧定义拒绝、新定义接受"的 witness | 剔除最大发布方后仍有 **20.4%** | 实测 Goose / Codex CLI / Gemini CLI 遇到工具被改**都不再询问**直接发送新路径参数 | 九个宿主里八个按名字索引授权 | 只警告型防御漏掉 **4,875–6,306** 次变更 | **55.7%** 的静默变更只改描述不改 schema | 作者自曝：Envelope 拦下 100% witness 但对描述变化完全失明
+🔗 https://arxiv.org/abs/2612.25397
+
+---
+
+### 🔬 Verifiable GraphRAG
+
+每个 RAG 回答带一张 Merkle 签名收据，第三方只凭公钥就能验证它当时看了什么。
+
+🏷️ 标签: #RAG #GraphRAG #AISafety #Compliance
+📊 亮点: Candor 版本化策略层（allow/qualify/abstain）+ VIR 收据（证据 ID + 图状态 + 策略版本 + 答案哈希进只追加 Merkle 日志）| **分层隔离评估**：收据层结构上惰性，最大偏移 **0.0068**；策略层拒答 **+38.8%**、relevancy −1.302；图层实体链接 **0 → 0.397** 但质量零提升 | 抗伪造 **13/13**，基线只 6/13 | **0/57** 个数字无证据支持 | 图扩展一跳 0.695、**两跳崩塌到 0.122**
+🔗 https://arxiv.org/abs/2612.20492

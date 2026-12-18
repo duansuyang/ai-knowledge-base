@@ -4,6 +4,8 @@ description: Model Context Protocol 相关项目索引
 ---
 
 # MCP 相关项目
+- [The Name Is Not the Tool](./_posts/2026-12-19-0135-mcp-stale-authority.md) - MCP 陈旧授权实测，21,902 次真实变更中 28.8% 授权已不覆盖工具 (2026-12-19)
+
 
 - [OpenAI Plugins](./_posts/2026-12-19-0035-openai-plugins.md) - 官方插件契约：plugin.json + .mcp.json + skills + agents + hooks (2026-12-19)
 

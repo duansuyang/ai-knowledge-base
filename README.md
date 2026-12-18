@@ -16,6 +16,10 @@
 
 ## 最近更新
 
+- 2026-12-19: [AnchorOpt](./_posts/2026-12-19-0135-anchoropt.md) - 边界条件化局部控制器优化 Agent harness，BFCL Gemma +20.3pp
+- 2026-12-19: [The Name Is Not the Tool](./_posts/2026-12-19-0135-mcp-stale-authority.md) - MCP 陈旧授权实测，21,902 次真实变更 28.8% 授权已失效
+- 2026-12-19: [Verifiable GraphRAG](./_posts/2026-12-19-0135-graphrag-vir.md) - Merkle 签名收据让 RAG 回答第三方可验证，13/13 抗伪造
+
 - 2026-12-19: [LazySweep](./_posts/2026-12-19-0105-lazysweep.md) - Agent 上下文删除重构成租-or-买，逼近事后最优 6.8% 内，输入省 42-66%
 - 2026-12-19: [Cirrus-Search-35B](./_posts/2026-12-19-0105-cirrus-search.md) - 自造题 + 异步 RL，35B 搜索 Agent 拿下 BrowseComp 85.6%
 - 2026-12-19: [DeepSeek Harness](./_posts/2026-12-19-0105-deepseek-harness.md) - everything-is-a-plugin 开源 Agent 运行时，29.7k 星 / 61 包
