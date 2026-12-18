@@ -20,3 +20,6 @@
 - [Tiny-Critic RAG](./../_posts/2026-03-03-1041-tiny-critic-rag.md) - 使用参数高效的小语言模型进行 Agentic RAG 回退
 
 相关文章列表
+- [WeLA](./_posts/2026-12-18-2335-wela.md) - 可寻址证据台账 + 证据角色分类器，端侧个人 Agent 六项指标 +26.8% (2026-12-18)
+- [LifeArcBench](./_posts/2026-12-18-2335-lifearcbench.md) - 中文生活服务长周期委托基准，检索/上下文供给是主要瓶颈 (2026-12-18)
+- [Query-Aware Truncation](./_posts/2026-12-18-2335-query-aware-truncation.md) - 长上下文评测须报证据召回率，中间截断在扭曲结论 (2026-12-18)

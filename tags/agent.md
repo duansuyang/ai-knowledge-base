@@ -39,3 +39,6 @@ description: Agent/IAG 相关项目索引
 - [daVinci-Searcher](./_posts/2026-12-18-2018-davinci-searcher.md) - 2000 条轨迹纯 SFT 训出深度研究 Agent，BrowseComp 66.4% (2026-12-18)
 - [Prefix-Cache Thrashing](./_posts/2026-12-18-2018-prefix-cache-thrashing.md) - 多轮 Agent 前缀缓存抖动，延迟放大 20-35 倍与准入控制 (2026-12-18)
 - [Headroom](./_posts/2026-12-18-2018-headroom.md) - Agent 上下文压缩层，工具输出/RAG chunk 压缩 21-57% (2026-12-18)
+- [WeLA](./_posts/2026-12-18-2335-wela.md) - 端侧个人 Agent 的可验证证据瓶颈与证据台账 (2026-12-18)
+- [LifeArcBench](./_posts/2026-12-18-2335-lifearcbench.md) - 个人 Agent 长周期日常委托基准，825 天连续情节 (2026-12-18)
+- [Query-Aware Truncation](./_posts/2026-12-18-2335-query-aware-truncation.md) - Agent 上下文溢出的 query-aware 截断策略与评测规范 (2026-12-18)
