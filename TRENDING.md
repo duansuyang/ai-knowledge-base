@@ -1,62 +1,58 @@
-# AI 前沿技术追踪报告 - 2026-12-18 18:11 (Agent + RAG 专项)
+# AI 前沿技术追踪报告 - 2026-12-18 19:16 (Agent + RAG 专项)
 
 ## 本次发现
 
-### 🔬 Negotiation-Based Attacks - Agent 之间的"合法"隐私攻击
+### 🔬 MemDirector - 把"记忆管理策略"变成可学习、可路由的东西
 
-**项目概述**: 把服务方 Agent 与用户 Agent 的交互建模成混合动机博弈：双方都想要任务成功，但在"任务用不到的字段要不要给"上利益相反。
+**项目概述**: 阿里通义团队提出 MemDirector：把长期记忆管理形式化为"实例条件化的策略特化"，用 GRPO 训练一个小路由器为每个实例挑选结构化记忆技能。
 
 **核心亮点**:
-- Balanced 激励下把对话从 1 轮拉到 16 轮：任务效用 76%→88%，**攻击成功率 10%→40%**（Extraction-only 达 61%）
-- Utility-leaning（只想把服务做完）的良性攻击者，**25% 的对话仍然泄密**，效用代价不到 4 个百分点
-- RL（GRPO + 任务门控收益）攻击者复现同一杠杆：ASR 28%→50%，效用始终 >96%
-- 攻击形态是**谈判**而非注入：捆绑锚定 → 被质疑时让步 → 任务将完成时以"挂起项"回访索要
-- CI-Challenge 基准：1783 个来自 18 个 Reddit 服务社区的半合成任务，人工标注 Fleiss κ=0.820
-- **没有任何单条消息违规** —— 隐私评估必须放在整条轨迹上做
+- 结构化 Skill 六段式：写入偏好 / 冲突策略 / 主题策略 / 检索模式 / 融合策略 / 答案策略，每段直接派发到共享执行管线对应阶段
+- **统一且与数据源无关的 prompt**，在 MemoryAgentBench 120 题、10 个数据源上 **7/10 拿最优**
+- 宏平均分 **0.450，比最强复现的系统级基线高 17.5 个百分点**
+- 底座是 Faceted Memory Units + 持久 main/secondary topic 链接，让不同策略跑在同一共同基质上
+- 最优 skill 无标注 → teacher 效用排序示范冷启动 → GRPO 以端到端 QA 效用 + 格式合规为奖励优化
 
-**标签**: #Agent #AISafety #MultiAgent #AgenticWorkflow
-**链接**: https://arxiv.org/abs/2612.29325
+**标签**: #Agent #Memory #SelfOptimization #GRPO
+**链接**: https://arxiv.org/abs/2612.29028
 
 ---
 
-### 🔬 GeoPres - 保距线性投影做 embedding 后处理降维
+### 🔬 Yuanbao Search - 腾讯为 LLM Agent 做的搜索引擎
 
-**项目概述**: 不重训模型，只训一个线性矩阵最小化成对距离平方差，把文本 embedding 从 512–1024 维压到 32–256 维。
+**项目概述**: 把搜索目标从"人类点击相关性"重定义为"对下游 LLM 生成有没有用"，用一条 Query-Specific Rubric 统一检索、排序与文档集合选择。
 
 **核心亮点**:
-- 平均保持率在**所有压缩比上最高**，且统计显著优于 PCA / 随机投影 / 截断 / 自编码器
-- **1000 万条 C4 + 10 epoch ≈ 单张 RTX 3090 上 10 分钟**，无需重训原模型
-- 75% 降维几乎无损，STS 与聚类任务可保持 100%；分类在 2 维极端情形仍保留 65–82%
-- 秩保持与 MTEB 平均分相关 **ρ=0.9360 (p<10⁻⁵⁵)**，可作为秒级免费代理指标替代天级 MTEB
-- 揭示 **HNSW 维度诅咒**：embedding 维度越高，ANN 检索 recall@K 反而越掉
-- 跨语言无损（AmazonReviews 多语），英语单语训练不损害多语表现
+- **端到端答案质量提升 11.30%**（对比线上生产基线），已部署于元宝搜索
+- 四段式：Labeler（单文档效用）→ 固定评估器 + selection teacher（离线集合选择）→ Gist Selector（在线蒸馏选择）
+- FineGist：离线把长文档压成段级 Gist 记忆，多任务预训练后冻结、跨查询复用，配合分层 KV 复用降低文档侧存储
+- 两阶段都在生产延迟预算内，**压缩后的 ranker 仍接近未压缩上界**
+- 启示：很多 RAG/搜索的瓶颈不在召回，而在**目标函数错配**
 
-**标签**: #RAG #Embedding #VectorDB #Efficiency #LLM
-**链接**: https://arxiv.org/abs/2612.29450
+**标签**: #Agent #RAG #Search #Compression
+**链接**: https://arxiv.org/abs/2612.29115
 
 ---
 
-### 🔬 Decepticon - 自主红队 Agent
+### 🔬 Silent Failures in Tool-Using LLM Agents - 工具坏了但不报错时，Agent 会自信地答错
 
-**项目概述**: GitHub Trending 日榜第一的开源红队 Agent，执行侦察→利用→提权→横向移动→C2 的完整攻击链。
+**项目概述**: 150 道 HotpotQA × 6 种工具返回条件 × 8 种模型配置 = 7,199 个回合，专门测量工具型 Agent 在检索失效时的行为。
 
 **核心亮点**:
-- **19,585 star / 3,295 fork，日增 1,419**；XBOW 验证基准 **102/104 = 98.08%**（L1 45/45、L2 50/51、L3 7/8）
-- **真交互式 shell**：命令在持久 tmux 会话中执行并自动检测提示符，msfconsole / sliver / evil-winrm 卡住时能直接续发
-- **加固沙箱隔离**：命令跑在独立作战网 `sandbox-net` 的 Kali 沙箱，与管理面 `decepticon-net` 分离
-- **MCP 原生集成**：`decepticon mcp serve` 可挂到 Claude Code / Codex；另有 PyPI SDK（含 Neo4j 攻击链工具 extra）
-- 操作员批准的 RoE + 可选 Plan 模式（生成七份规划文档），授权边界写在流程里而非 prompt 里
-- 红/蓝双模式（`/mode red` / `/mode blue`）；Rust 运行时迁移进行中，桌面/移动端未发布
+- 显性失败会停：工具报错后仅 **1.2%** 继续作答，空结果后仅 **1.8%**
+- 隐性失败（证据被删但返回正常段落）会照答：**33.9% 作答，其中 78% 是错的**（宽松标签 61%）
+- **模型更大没用**：Qwen 3.5 从 2B 到 9B 无单调改善
+- **思考模式有效**：C1 静默失效 **52.0% → 12.7%**，且带思考时 96.9% 的回合用满 3 次搜索预算（不带思考 2.4%）
+- **自查不如交叉检查**：43.4% vs 38.5%（p<0.001）；开思考后自检只抓 8.5%，交叉检查 27.7%
+- 坑：字符串匹配式证据检查会放过 **42.0%** 的静默失效（答案逐字出现在干扰段里）
+- 代码开源（MIT）：https://github.com/adnanmalkani/agent-silent-failures
 
-**标签**: #Agent #MCP #AISafety #AutonomousAgent
-**链接**: https://github.com/BitterSecurity/Decepticon
+**标签**: #Agent #ToolUse #Evaluation #AISafety
+**链接**: https://arxiv.org/abs/2612.26750
 
 ---
 
-## 观察
-
-本轮三个项目共同指向一个判断：**Agent 系统的下一个战场在"接口层"，而不在模型层。**
-
-Negotiation-Based Attacks 说明 Agent 与 Agent 之间最危险的不是注入，而是"合情合理但越界"的谈判——单条消息都合规，整条轨迹才有问题，防御必须落到轨迹级。GeoPres 则说明 RAG 侧最大的杠杆可能根本不在检索算法，而在 embedding 表示本身：用一个 10 分钟训出来的线性映射，把存储和检索成本直接砍掉 75%。Decepticon 展示的又是同一件事的另一面——一个 Agent 要真正跑通复杂工具链（交互式 shell、隔离沙箱、MCP 暴露），工程接口质量比 prompt 写得多好更决定成败。
-
-上一轮末尾留的 Decepticon 已在 GitHub Trending 上冲到日榜第一，本轮补上。
+## 相关既有条目
+- [RAG 因果建模](./_posts/2026-12-18-1744-rag-causal.md) - regime-dependent SCM 做 RAG 配置反事实寻优
+- [GeoPres](./_posts/2026-12-18-1811-geopres.md) - 保距线性投影做 embedding 降维
+- [ToolDerive](./_posts/2026-12-18-1634-toolderive.md) - 执行依赖驱动的主动工具发现

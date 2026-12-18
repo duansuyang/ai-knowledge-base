@@ -6,6 +6,9 @@ description: Agent/IAG 相关项目索引
 # Agent 相关项目
 
 ## 最新更新
+- [MemDirector](./_posts/2026-12-18-1916-memdirector.md) - 实例条件化策略路由做长期记忆管理，GRPO 训练，宏平均 +17.5pp (2026-12-18)
+- [Yuanbao Search](./_posts/2026-12-18-1916-yuanbao-search.md) - 腾讯为 Agent 做的搜索引擎，从相关性转向下游生成效用，+11.3% (2026-12-18)
+- [Silent Failures](./_posts/2026-12-18-1916-silent-failures.md) - 工具隐性失效下 Agent 33.9% 照答且 78% 错，思考模式可解 (2026-12-18)
 - [Negotiation-Based Attacks](./_posts/2026-12-18-1811-negotiation-attacks.md) - Agent 间混合动机博弈，多轮对话让越权取数 ASR 翻近 4 倍 (2026-12-18)
 - [Decepticon](./_posts/2026-12-18-1811-decepticon.md) - 自主红队 Agent，真实攻击链 + MCP 化，XBOW 98.08% (2026-12-18)
 

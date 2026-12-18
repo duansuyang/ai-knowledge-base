@@ -1,5 +1,7 @@
 # Memory
 
+- [MemDirector](./_posts/2026-12-18-1916-memdirector.md) - 记忆策略路由 + Faceted Memory Units，MemoryAgentBench 0.450 (+17.5pp) (2026-12-18)
+
 - [Mirabase](./_posts/2026-12-18-1634-mirabase.md) - 开源 Agent 上下文系统，LoCoMo 输入 token -82.4% (2026-12-18)
 - [BoRSI](./_posts/2026-12-18-1421-borsi.md) - 脑启发的递归自改进 Agent 记忆架构 (2026-12-18)
 记忆相关项目

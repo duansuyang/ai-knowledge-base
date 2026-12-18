@@ -1,37 +1,31 @@
-🔬 **AI 前沿追踪 (Agent + RAG) - 2026-12-18 18:11**
+🔬 **AI 前沿追踪 (Agent + RAG) - 2026-12-18 19:16**
 
 ---
 
-### 🔬 Negotiation-Based Attacks
+### 🔬 MemDirector
 
-服务方 Agent 与用户 Agent 的混合动机博弈：双方都想完成任务，却在"任务用不到的字段"上利益相反。多轮对话让越权取数攻击成功率翻近 4 倍。
+把"长期记忆怎么管"变成可学习的策略路由问题：GRPO 训练路由器，为每个实例挑结构化记忆技能（写入/冲突/主题/检索/融合/答案）。
 
-🏷️ 标签: #Agent #AISafety #MultiAgent #AgenticWorkflow
-📊 亮点: H=1→16 任务效用 76%→88%、ASR 10%→40% | 良性攻击者 25% 对话泄密、效用代价 <4pp | 攻击形态是"谈判"不是注入，单条消息都合法
-🔗 https://arxiv.org/abs/2612.29325
-
----
-
-### 🔬 GeoPres
-
-不重训模型，只训一个线性矩阵最小化成对距离平方差，把文本 embedding 从 512–1024 维压到 32–256 维。
-
-🏷️ 标签: #RAG #Embedding #VectorDB #Efficiency
-📊 亮点: 所有压缩比上平均保持率最高，显著优于 PCA/随机投影 | 1000 万条 C4 + 单卡 3090 十分钟训完 | 秩保持与 MTEB 相关 ρ=0.936，可当秒级代理指标 | 揭示 HNSW 维度诅咒
-🔗 https://arxiv.org/abs/2612.29450
+🏷️ 标签: #Agent #Memory #SelfOptimization #GRPO
+📊 亮点: MemoryAgentBench 宏平均 0.450，比最强基线 +17.5pp | 统一 prompt 在 10 个数据源中 7 个拿最优 | 结构化 Skill 可验证可消融 | Faceted Memory Units 共享执行管线
+🔗 https://arxiv.org/abs/2612.29028
 
 ---
 
-### 🔬 Decepticon
+### 🔬 Yuanbao Search
 
-GitHub Trending 日榜第一的开源自主红队 Agent，执行侦察→利用→提权→横向移动→C2 完整攻击链。
+腾讯为 LLM Agent 做的搜索引擎：把目标从"人类点击相关性"换成"对下游生成有没有用"。
 
-🏷️ 标签: #Agent #MCP #AISafety #AutonomousAgent
-📊 亮点: 19.6k star，日增 1,419 | XBOW 基准 102/104 = 98.08% | 持久 tmux 会话跑真交互式工具 | 作战网与管理面隔离的 Kali 沙箱 | 可作 MCP Server 挂 Claude Code/Codex
-🔗 https://github.com/BitterSecurity/Decepticon
+🏷️ 标签: #Agent #RAG #Search #Compression
+📊 亮点: 端到端答案质量 +11.30%，已上线元宝搜索 | Query-Specific Rubric 统一检索/排序/集合选择 | FineGist 离线段级压缩 + 分层 KV 复用，压缩后仍接近未压缩上界 | 印证瓶颈常在目标函数错配
+🔗 https://arxiv.org/abs/2612.29115
 
 ---
 
-💡 **本轮观察**: 三个项目都指向"接口层"而非"模型层"——Agent 间的越权只有轨迹级才看得见，RAG 的最大杠杆可能只在 embedding 表示上，红队 Agent 的成败也由工程接口而非 prompt 决定。
+### 🔬 Silent Failures in Tool-Using LLM Agents
 
-✅ 已同步至 GitHub 知识库
+工具悄悄失效时（返回正常但无关的段落），Agent 会流畅地自信答错。
+
+🏷️ 标签: #Agent #ToolUse #Evaluation #AISafety
+📊 亮点: 7,199 回合实测 | 隐性失效下 33.9% 照答、78% 错 | 模型更大没用，思考模式把失效从 52% 降到 12.7% | 自查不如交叉检查（43.4% vs 38.5%）| 代码开源
+🔗 https://arxiv.org/abs/2612.26750

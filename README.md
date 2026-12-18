@@ -15,6 +15,10 @@
 - [Memory](./tags/memory.md)
 
 ## 最近更新
+- 2026-12-18: [MemDirector](./_posts/2026-12-18-1916-memdirector.md) - 记忆管理变成可学习的策略路由，MemoryAgentBench +17.5pp
+- 2026-12-18: [Yuanbao Search](./_posts/2026-12-18-1916-yuanbao-search.md) - 腾讯为 LLM Agent 做的搜索，端到端答案质量 +11.3%
+- 2026-12-18: [Silent Failures](./_posts/2026-12-18-1916-silent-failures.md) - 工具悄悄失效时 Agent 会自信答错，开思考可降 52%→12.7%
+
 - 2026-12-18: [Negotiation-Based Attacks](./_posts/2026-12-18-1811-negotiation-attacks.md) - Agent 间混合动机博弈，多轮对话 ASR 10%→40%
 - 2026-12-18: [GeoPres](./_posts/2026-12-18-1811-geopres.md) - 保距线性投影做 embedding 后处理降维，75% 压缩几乎无损
 - 2026-12-18: [Decepticon](./_posts/2026-12-18-1811-decepticon.md) - 自主红队 Agent，真实攻击链 + MCP，XBOW 98.08%
