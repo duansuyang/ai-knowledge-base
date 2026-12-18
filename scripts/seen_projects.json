@@ -526,6 +526,38 @@
         "Agent",
         "SelfOptimization"
       ]
+    },
+    {
+      "name": "NavRSI",
+      "url": "https://arxiv.org/abs/2612.25663",
+      "reported_at": "2026-12-18T16:34:00",
+      "tags": [
+        "Agent",
+        "AgentSelfOptimization",
+        "MultiObjective"
+      ]
+    },
+    {
+      "name": "ToolDerive",
+      "url": "https://arxiv.org/abs/2612.22756",
+      "reported_at": "2026-12-18T16:34:00",
+      "tags": [
+        "Agent",
+        "RAG",
+        "ToolRetrieval",
+        "MCP"
+      ]
+    },
+    {
+      "name": "Mirabase",
+      "url": "https://github.com/mirabase/mirabase",
+      "reported_at": "2026-12-18T16:34:00",
+      "tags": [
+        "Agent",
+        "RAG",
+        "Memory",
+        "MCP"
+      ]
     }
   ]
 }

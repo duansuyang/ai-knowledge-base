@@ -16,6 +16,10 @@
 
 ## 最近更新
 
+- 2026-12-18: [NavRSI](./_posts/2026-12-18-1634-navrsi.md) - 帕累托前沿导航的多目标 Agent 自我改进，HV 中位提升 23%
+- 2026-12-18: [ToolDerive](./_posts/2026-12-18-1634-toolderive.md) - 执行依赖驱动的主动工具发现（EGCA），PlanBench-XL 70.7%
+- 2026-12-18: [Mirabase](./_posts/2026-12-18-1634-mirabase.md) - 开源 Agent 上下文系统，LoCoMo 输入 token 降低 82.4%
+
 - 2026-12-18: [BoRSI](./_posts/2026-12-18-1421-borsi.md) - 脑启发的 Agent 递归自改进记忆架构，DeepSWE 83.93%
 - 2026-12-18: [EvoSynth](./_posts/2026-12-18-1421-evosynth.md) - 能力诊断驱动的工具智能体自进化数据合成
 - 2026-12-18: [QMMR](./_posts/2026-12-18-1421-qmmr.md) - 量子启发的 RAG 重排序与冗余控制

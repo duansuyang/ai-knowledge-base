@@ -6,6 +6,8 @@ description: Agent/IAG 相关项目索引
 # Agent 相关项目
 
 ## 最新更新
+- [ToolDerive](./_posts/2026-12-18-1634-toolderive.md) - 执行依赖驱动的主动工具发现，PlanBench-XL 70.7% (2026-12-18)
+- [NavRSI](./_posts/2026-12-18-1634-navrsi.md) - 帕累托前沿导航的多目标 Agent 自我改进，HV 中位 +23% (2026-12-18)
 
 - [BoRSI](./_posts/2026-12-18-1421-borsi.md) - 脑启发的递归自改进 Agent 记忆架构，DeepSWE 83.93% (2026-12-18)
 - [EvoSynth](./_posts/2026-12-18-1421-evosynth.md) - 能力诊断驱动的工具智能体自进化数据合成，纯SFT超14B基线 (2026-12-18)
