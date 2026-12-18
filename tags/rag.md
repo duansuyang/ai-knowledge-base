@@ -1,4 +1,6 @@
 # rag
+- [SciHelix](./_posts/2026-12-18-2235-scihelix.md) - 角色感知证据路由补跨学科输入，5 基准 +0.88~3.63pp，59.3% 运行零额外 token (2026-12-18)
+
 - [CompassRAG](./_posts/2026-12-18-2128-compassrag.md) - 动态证据图 DEG 驱动多轮 GraphRAG，Heavy 折叠可丢全部原文仍保精度 (2026-12-18)
 
 

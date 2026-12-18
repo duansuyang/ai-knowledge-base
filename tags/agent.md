@@ -4,6 +4,12 @@ description: Agent/IAG 相关项目索引
 ---
 
 # Agent 相关项目
+- [SciHelix](./_posts/2026-12-18-2235-scihelix.md) - 角色感知证据路由，用输入/输出匹配补 Agent 计划缺失的跨学科输入 (2026-12-18)
+
+- [FOLIA](./_posts/2026-12-18-2235-folia.md) - rollout-free 早期轮次信用重分配，解 Agentic RL 的 early-turn credit failure (2026-12-18)
+
+- [SAS vs MAS](./_posts/2026-12-18-2235-sas-vs-mas.md) - 优化过的单 Agent 在新底座全面打平多 Agent，便宜 3 倍，实践建议"先优化 SAS" (2026-12-18)
+
 - [EvoGraph](./_posts/2026-12-18-2128-evograph.md) - 演化历史图 + 仓库作用域约束 Coding Agent 技能自进化，解决率 +6.9~14.0% (2026-12-18)
 
 

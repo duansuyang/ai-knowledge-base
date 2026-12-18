@@ -16,6 +16,10 @@
 
 ## 最近更新
 
+- 2026-12-18: [SAS vs MAS](./_posts/2026-12-18-2235-sas-vs-mas.md) - 优化后的单 Agent 在新底座全面打平多 Agent，便宜最多 3 倍
+- 2026-12-18: [FOLIA](./_posts/2026-12-18-2235-folia.md) - 无额外 rollout 修复 Agentic RL 早期轮次信用失效
+- 2026-12-18: [SciHelix](./_posts/2026-12-18-2235-scihelix.md) - 角色感知证据路由给科学 Agent 补跨学科输入，+0.88~3.63pp
+
 - 2026-12-18: [EvoGraph](./_posts/2026-12-18-2128-evograph.md) - 技能演化历史图 + 仓库作用域约束，Coding Agent 解决率 +6.9~14.0%
 - 2026-12-18: [SWELSP](./_posts/2026-12-18-2128-swelsp.md) - LSP 符号索引接进 bash 工作流，API 成本降 10-30%
 - 2026-12-18: [CompassRAG](./_posts/2026-12-18-2128-compassrag.md) - 动态证据图驱动多轮 GraphRAG，+3.17 EM / +2.97 F1

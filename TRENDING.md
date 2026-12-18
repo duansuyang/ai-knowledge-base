@@ -1,53 +1,55 @@
-# AI 前沿技术追踪报告 - 2026-12-18 21:28 (Agent + RAG 专项)
+# AI 前沿技术追踪报告 - 2026-12-18 22:35 (Agent + RAG 专项)
 
 ## 本次发现
 
-### 🔬 EvoGraph - 技能也要有演化历史和作用域
+### 🔬 What Do Additional Agents Buy? - 单 Agent 也能打赢多 Agent
 
-**项目概述**: 浙江大学 + 蚂蚁集团（ICLR 2027 接收）提出 EvoGraph，用「演化历史图（EHG）」管理 Coding Agent 的技能库 —— 记住技能怎么一步步改过、也记住技能属于哪个仓库，从而避免知识退化与跨仓库污染。
+**项目概述**: 剑桥大学 + Google Cloud AI Research 做了严格受控的对照实验：给单 Agent（SAS）和多 Agent（MAS）同样的优化预算、同一初始 Agent、同一评测 split，结果新底座上 SAS 全面打平甚至反超 MAS。
 
 **核心亮点**:
-- **SWE-bench Verified/Pro 上 2 benchmark × 4 底座共 8 个设置全部第一**：Verified +2.71%~13.74%，Pro +8.42%~31.21%，相对最强基线平均 **+6.90%~14.04%**
-- **反直觉发现**：知识累积式自进化方法（ReasoningBank / MemGovern）在 16 组对比中有 **11 组跑不过通用 Coding Agent** —— 盲目积累经验可能还不如不积累
-- **Evolution History Graph**：保留技能历史版本 + revision / derivation / consolidation 三类关系，能识别"每次都合理、累加却把通用技能窄化成一个 API"这种单步看不出的退化
-- **仓库作用域约束**：检索时禁止跨仓库错误复用，更新时禁止用某仓库经验改写通用技能
-- 消融显示去掉整个 EHG 损失最大（-7.30% / -10.73%）；墙钟时间与 Claude Code 相当，8 组中 6 组更快；评测按 base commit 时间排序防泄漏
+- **Sonnet 5 / Gemini 3.8 Flash 上 SAS 在所有基准打平或胜过 MAS**，最多便宜 **3×**、中位延迟低最多 3×
+- **优化器自己会选 SAS**：允许自由构建时它探索 MAS 候选，但 24 次搜索只有 1 次最终返回 MAS（BBEH），BrowseComp-Plus 上 28 次只有 1 次
+- **MAS 增益随模型能力单调收缩**：4× MAS vs 单 Agent → Qwen3-235B **+15.8** → Sonnet 4.6 +5.4 → Sonnet 5 +1.6 → Gemini 3.8 Flash **−0.3**
+- **反超已发表 SOTA MAS**：SWE-bench Lite SAS **66.2%** vs HyperAgent 60.0%（成本 $0.87 vs $1.29）；WideSearch Row F1 49.5 vs A-MapReduce 43.9，成本 1/3
+- **单上下文检验**：把 MAS 角色串行塞进一个上下文，除 BrowseComp-Plus 外打平或超过原 MAS；对齐计算预算后差距也消失
+- **并行仍是真收益**：MAS p90 延迟为 SAS 的 0.68–0.88×
 
-**标签**: #Agent #SelfOptimization #CodingAgent #Memory #ICLR2027
-**链接**: https://arxiv.org/abs/2612.28888
+**标签**: #Agent #MultiAgent #AgentEvaluation #TestTimeCompute #CostEfficiency
+**链接**: https://arxiv.org/abs/2612.28759
 
 ---
 
-### 🔬 SWELSP - 把 LSP 符号索引塞进 bash 输出
+### 🔬 FOLIA - Agentic RL 的早期轮次信用失效修复
 
-**项目概述**: 清华大学 + 华东师范大学（ICLR 2027 接收）提出 SWELSP，在 grep / traceback 输出上直接标注符号 ID，Agent 用 ID 一步取回定义与引用，API 成本直降 10-30%。
+**项目概述**: 达特茅斯学院 + Amazon 提出 FOLIA，用「反事实局部影响 + 终局后见」两路信号融合做 rollout-free 的轮次信用重分配，解决长程 Agentic RL 里早期关键动作拿不到学习信号的问题。
 
 **核心亮点**:
-- **API 成本降 10.1%~21.3%（SWE-bench Multilingual）与 19.8%~29.6%（SWE-QA）**，任务性能不降反微升
-- **唯一降本的配置**：SWE-Pruner 与 LocAgent 在 SWE-QA 上成本反而上升 29.2% 与 **132.3%** —— 检索更准但 Agent 行为没变就是纯亏
-- **不新增工作流，而是改造既有 bash 输出**：正对"工具给了但 Agent 不用"这个落地问题（对比 Serena）
-- **零额外模型、零语言专用管线**：用通用 LSP，LocAgent/RepoGraph 基本只支持 Python
-- 交互轮数 78.7 → **59.3**（V4-Flash）；在 openhands 中对 Serena、AiderMap 取得最低 Cost/Resolved
-- 反例警示：token 节省不必以少检索为代价（GPT-5.5 上轮数反增但 Judge 分与成本双改善）
+- **理论刻画 early-turn credit failure**：MC 估计早期误差被采样噪声主导，可靠估计所需 rollout 随 horizon 指数增长；IGPO 首轮误差 0.49 vs 末轮 0.33
+- **零额外 rollout**：只从已采样轨迹榨信息——反事实消融环境响应测下一步偏移，终局后见定方向，置信门融合后重分配 advantage
+- **多跳 QA 平均 F1 一致提升**：3B 上 GRPO 0.429→0.453、IGPO 0.435→0.457、GiGPO 0.442→0.456；7B 上 GiGPO 0.518→0.527
+- **WebShop 成功率大幅提升**：3B GiGPO 0.573→**0.648**，7B GiGPO 0.701→**0.721**
+- **开销极低**：每步训练时间仅 +3.5%~5.2%，峰值显存 +0.3~0.6 GB
+- **训练动力学发现**：基础方法约 100 步进入平台期后不再提升，FOLIA 在平台期之后仍持续爬升
 
-**标签**: #Agent #CodingAgent #Efficiency #TokenOptimization #ICLR2027
-**链接**: https://arxiv.org/abs/2612.29124
+**标签**: #Agent #RL #AgenticRL #CreditAssignment #LongHorizon
+**链接**: https://arxiv.org/abs/2612.28717
 
 ---
 
-### 🔬 CompassRAG - 动态证据图驱动的多轮 GraphRAG
+### 🔬 SciHelix - 角色感知的证据路由
 
-**项目概述**: 中科院计算所 AI 安全实验室 + 美团提出 CompassRAG，把答案相关事实存成带来源的三元组（DEG），既做跨轮工作记忆又驱动下一轮检索。
+**项目概述**: 浙江科技大学 + Pryos 智能科技提出 SciHelix，用「资源A的输出 ↔ 资源B的输入」的角色匹配，找出能补上科学 Agent 计划缺口的跨学科工具（如 GIS 算降雨面积）。
 
 **核心亮点**:
-- **平均超最强基线 +3.17 EM / +2.97 F1**；MuSiQue EM 46.3（对比 HippoRAG 2 的 37.2）
-- **Heavy 折叠删除全部原始段落文本后性能几乎不掉**（60.77 vs 60.60 EM）→ 结构化记忆确实能替代原始上下文
-- **DEG-Frontier 重排**：按候选段落能否扩展最新证据实体的覆盖率加权，让检索沿证据链往外走
-- **Query-Aware 图检索**：用当前 query 条件化关系边权，区别于只把关系当连通性的传统 GraphRAG
-- **反直觉发现**：多轮交互本身不保证提升 GraphRAG —— HippoRAG 2 / MemGraphRAG 套多轮后 2Wiki 涨、HotpotQA 跌
-- 预算受控检索：多轮 vs 单轮 R@10 +2.25%~+4.98%、CR@10 +6.33%~+11.56%
+- **5 个基准、21,840 次配对运行**，准确率提升 **+0.88~3.63 pp**；50 个 selector×基准组合中 **43 个**提升
+- **净收益 +392 个正确答案**（511 次修复 − 119 次退化），511 次修复中 **391 次**涉及异质证据
+- **保留率 ≥96.3%**，**59.3% 的运行不多花一个 token**（总 token 上升 46.4%）
+- **"该不该加"比"加哪个"更省**：Sufficiency 头拦下 481 次潜在尝试中的 152 次，省 14.2% token 仍保留 21/25 的修复；Always Try 反而多花 11.0% token
+- **结构映射理论表示资源角色**：ρ(k) = (x_k, I_k, O_k, h_k)，输入/输出角色 + 来源/领域/知识类型标签
+- **自监督信号**：同一 solver 的配对试验当标签，无需人工标注；扩展失败可回退原答案
+- MedCalc 上把字符上限恢复到原始 4,200，仍 +2.96 pp
 
-**标签**: #RAG #GraphRAG #AgenticRAG #Memory #MultiHopQA
-**链接**: https://arxiv.org/abs/2612.14996
+**标签**: #RAG #AgenticRAG #Retrieval #Agent #ToolUse
+**链接**: https://arxiv.org/abs/2612.24405
 
 ---
