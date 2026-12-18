@@ -16,6 +16,12 @@
 
 ## 最近更新
 
+- 2026-12-18: [BoRSI](./_posts/2026-12-18-1421-borsi.md) - 脑启发的 Agent 递归自改进记忆架构，DeepSWE 83.93%
+- 2026-12-18: [EvoSynth](./_posts/2026-12-18-1421-evosynth.md) - 能力诊断驱动的工具智能体自进化数据合成
+- 2026-12-18: [QMMR](./_posts/2026-12-18-1421-qmmr.md) - 量子启发的 RAG 重排序与冗余控制
+- 2026-12-18: [PinPatch](./_posts/2026-12-18-1311-pinpatch.md) - 从失败中自进化但不做自我诊断的 Agent 程序
+- 2026-12-18: [ModCue](./_posts/2026-12-18-1311-modcue.md) - 多智能体系统的模型化失败归因
+
 - 2026-03-06: [Mem0](./_posts/2026-03-06-0936-mem0.md) - AI记忆层，48.8k Stars
 - 2026-03-06: [Qwen3-TTS](./_posts/2026-03-06-0936-qwen3-tts.md) - 阿里巴巴Qwen多语种TTS模型
 - 2026-03-04: [Anthropic Skills](./_posts/2026-03-04-2125-anthropic-skills.md) - Anthropic公开的Claude Agent Skills仓库

@@ -326,7 +326,7 @@
       "reported_at": "2026-03-06T01:25:00"
     },
     {
-      "name": "\u03c4-Knowledge",
+      "name": "τ-Knowledge",
       "url": "https://arxiv.org/abs/2603.04370",
       "reported_at": "2026-03-06T01:25:00"
     },
@@ -479,6 +479,53 @@
       "name": "AgenticRAG-Survey",
       "url": "https://github.com/asinghcsu/AgenticRAG-Survey",
       "reported_at": "2026-03-06T19:41:00"
+    },
+    {
+      "name": "BoRSI",
+      "url": "https://arxiv.org/abs/2612.24958",
+      "reported_at": "2026-12-18T14:21:00",
+      "tags": [
+        "Agent",
+        "AgentSelfOptimization",
+        "Memory"
+      ]
+    },
+    {
+      "name": "EvoSynth",
+      "url": "https://arxiv.org/abs/2612.29131",
+      "reported_at": "2026-12-18T14:21:00",
+      "tags": [
+        "Agent",
+        "ToolUse",
+        "MCP"
+      ]
+    },
+    {
+      "name": "QMMR",
+      "url": "https://arxiv.org/abs/2612.28510",
+      "reported_at": "2026-12-18T14:21:00",
+      "tags": [
+        "RAG",
+        "Reranking"
+      ]
+    },
+    {
+      "name": "ModCue",
+      "url": "https://arxiv.org/abs/2612.26013",
+      "reported_at": "2026-12-18T13:11:00",
+      "tags": [
+        "Agent",
+        "MultiAgent"
+      ]
+    },
+    {
+      "name": "PinPatch",
+      "url": "https://arxiv.org/abs/2612.25716",
+      "reported_at": "2026-12-18T13:11:00",
+      "tags": [
+        "Agent",
+        "SelfOptimization"
+      ]
     }
   ]
 }
